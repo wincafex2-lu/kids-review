@@ -71,22 +71,22 @@
     {
      "word": "o",
      "meaning": "短母音，例如 hot、dog、box",
-     "say": "hot. dog. box."
+     "say": "hot / dog / box"
     },
     {
      "word": "o_e",
      "meaning": "長母音，o 念字母 O 的名字，e 不發音，例如 home、nose、rose",
-     "say": "home. nose. rose."
+     "say": "home / nose / rose"
     },
     {
      "word": "hop / hope",
      "meaning": "hop 跳；hope 希望。只差一個 e，o 的念法就不一樣",
-     "say": "hop. hope."
+     "say": "hop / hope"
     },
     {
      "word": "not / note",
      "meaning": "not 不；note 筆記",
-     "say": "not. note."
+     "say": "not / note"
     }
    ]
   },
@@ -754,6 +754,150 @@
    "answer": 0,
    "why": "hot 的 o 是短母音。",
    "listen": "hot"
+  },
+  {
+   "type": "group",
+   "cat": "聽短文",
+   "passage": "Teacher: Is this your pencil, Sam?\nSam: No, it's not.\nTeacher: Is this your pencil, Ann?\nAnn: Yes, it is. Thank you.\nTeacher: You're welcome.",
+   "listen": "Teacher: Is this your pencil, Sam?\nSam: No, it's not.\nTeacher: Is this your pencil, Ann?\nAnn: Yes, it is. Thank you.\nTeacher: You're welcome.",
+   "items": [
+    {
+     "type": "mc",
+     "q": "老師拿的是什麼？",
+     "options": [
+      "✏️ 鉛筆",
+      "🖊️ 原子筆",
+      "📏 尺",
+      "📕 書"
+     ],
+     "answer": 0,
+     "why": "Is this your pencil? 這是你的鉛筆嗎？"
+    },
+    {
+     "type": "mc",
+     "q": "鉛筆是誰的？",
+     "options": [
+      "Ann",
+      "Sam",
+      "老師",
+      "不知道"
+     ],
+     "answer": 0,
+     "why": "Ann 說 Yes, it is. 是她的。"
+    },
+    {
+     "type": "mc",
+     "q": "Sam 怎麼回答？",
+     "options": [
+      "No, it's not.",
+      "Yes, it is.",
+      "No, I'm not.",
+      "Thank you."
+     ],
+     "answer": 0,
+     "why": "Sam 說 No, it's not. 不是他的。"
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "cat": "聽短文",
+   "passage": "Jack: Oh no! My eraser!\nKate: Is this your eraser?\nJack: No, it's not. My eraser is blue.\nKate: Is this your eraser? It's blue.\nJack: Yes, it is! Thank you, Kate.",
+   "listen": "Jack: Oh no! My eraser!\nKate: Is this your eraser?\nJack: No, it's not. My eraser is blue.\nKate: Is this your eraser? It's blue.\nJack: Yes, it is! Thank you, Kate.",
+   "items": [
+    {
+     "type": "mc",
+     "q": "Jack 在找什麼？",
+     "options": [
+      "橡皮擦",
+      "麥克筆",
+      "尺",
+      "鉛筆"
+     ],
+     "answer": 0,
+     "why": "Oh no! My eraser! 他的橡皮擦不見了。"
+    },
+    {
+     "type": "mc",
+     "q": "Jack 的橡皮擦是什麼顏色？",
+     "options": [
+      "🔵 藍色",
+      "🔴 紅色",
+      "🟢 綠色",
+      "🟡 黃色"
+     ],
+     "answer": 0,
+     "why": "My eraser is blue."
+    },
+    {
+     "type": "mc",
+     "q": "Kate 第幾次拿對了？",
+     "options": [
+      "第二次",
+      "第一次",
+      "第三次",
+      "都沒有"
+     ],
+     "answer": 0,
+     "why": "第一次 Jack 說 No, it's not.，第二次說 Yes, it is!"
+    },
+    {
+     "type": "tf",
+     "q": "Jack 最後向 Kate 說謝謝。",
+     "answer": true,
+     "why": "Thank you, Kate."
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "cat": "聽短文",
+   "passage": "Good morning! It's sunny today.\nIt's seven thirty. Time for school!\nLook! A red pen.\nIs this your pen, Lisa? No, it's not.\nIs this your pen, Ken? Yes, it is. Thank you!",
+   "listen": "Good morning! It's sunny today.\nIt's seven thirty. Time for school!\nLook! A red pen.\nIs this your pen, Lisa? No, it's not.\nIs this your pen, Ken? Yes, it is. Thank you!",
+   "items": [
+    {
+     "type": "mc",
+     "q": "今天天氣怎麼樣？",
+     "options": [
+      "☀️ 晴天",
+      "🌧️ 雨天",
+      "☁️ 陰天",
+      "💨 颳風"
+     ],
+     "answer": 0,
+     "why": "It's sunny today."
+    },
+    {
+     "type": "mc",
+     "q": "現在幾點？",
+     "options": [
+      "7 點 30 分",
+      "7 點整",
+      "3 點 30 分",
+      "11 點 30 分"
+     ],
+     "answer": 0,
+     "why": "It's seven thirty."
+    },
+    {
+     "type": "mc",
+     "q": "撿到的筆是誰的？",
+     "options": [
+      "Ken",
+      "Lisa",
+      "說話的人",
+      "老師"
+     ],
+     "answer": 0,
+     "why": "Ken 說 Yes, it is."
+    },
+    {
+     "type": "tf",
+     "q": "撿到的是一枝藍色的筆。",
+     "answer": false,
+     "why": "A red pen. 是紅色的筆。"
+    }
+   ]
   }
  ]
 }

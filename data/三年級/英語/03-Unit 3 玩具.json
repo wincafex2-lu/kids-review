@@ -88,27 +88,27 @@
     {
      "word": "Pp",
      "meaning": "例如 pen、pig",
-     "say": "P. pen. pig."
+     "say": "P / pen / pig"
     },
     {
      "word": "Qq",
      "meaning": "例如 queen",
-     "say": "Q. queen."
+     "say": "Q / queen"
     },
     {
      "word": "Rr",
      "meaning": "例如 robot、red",
-     "say": "R. robot. red."
+     "say": "R / robot / red"
     },
     {
      "word": "Ss",
      "meaning": "例如 six、sad",
-     "say": "S. six. sad."
+     "say": "S / six / sad"
     },
     {
      "word": "Tt",
      "meaning": "例如 ten、toy",
-     "say": "T. ten. toy."
+     "say": "T / ten / toy"
     }
    ]
   },
@@ -794,6 +794,150 @@
    "answer": 0,
    "why": "toy 開頭的字母是 Tt。",
    "listen": "toy"
+  },
+  {
+   "type": "group",
+   "cat": "聽短文",
+   "passage": "Hi, I'm Amy. I'm nine.\nLook! This is my toy box.\nWhat's this? It's a doll.\nWhat's that? It's a robot.\nAnd this is my yo-yo.",
+   "listen": "Hi, I'm Amy. I'm nine.\nLook! This is my toy box.\nWhat's this? It's a doll.\nWhat's that? It's a robot.\nAnd this is my yo-yo.",
+   "items": [
+    {
+     "type": "mc",
+     "q": "Amy 幾歲？",
+     "options": [
+      "9 歲",
+      "8 歲",
+      "10 歲",
+      "7 歲"
+     ],
+     "answer": 0,
+     "why": "I'm nine. 是「我九歲」。"
+    },
+    {
+     "type": "mc",
+     "q": "Amy 說「What's this?」的答案是什麼？",
+     "options": [
+      "🪆 洋娃娃",
+      "🤖 機器人",
+      "🪀 溜溜球",
+      "🪁 風箏"
+     ],
+     "answer": 0,
+     "why": "What's this? It's a doll."
+    },
+    {
+     "type": "mc",
+     "q": "比較遠的東西（that）是什麼？",
+     "options": [
+      "🤖 機器人",
+      "🪆 洋娃娃",
+      "⚽ 球",
+      "🚗 玩具車"
+     ],
+     "answer": 0,
+     "why": "What's that? It's a robot."
+    },
+    {
+     "type": "tf",
+     "q": "Amy 的玩具箱裡有溜溜球。",
+     "answer": true,
+     "why": "And this is my yo-yo. 這是我的溜溜球。"
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "cat": "聽短文",
+   "passage": "Ben: Come here, Lily!\nLily: What's that?\nBen: It's a kite.\nLily: What's this?\nBen: It's a ball. Oops! I'm sorry.\nLily: That's OK.",
+   "listen": "Ben: Come here, Lily!\nLily: What's that?\nBen: It's a kite.\nLily: What's this?\nBen: It's a ball. Oops! I'm sorry.\nLily: That's OK.",
+   "items": [
+    {
+     "type": "mc",
+     "q": "Ben 一開始對 Lily 說什麼？",
+     "options": [
+      "過來這裡",
+      "對不起",
+      "謝謝你",
+      "你幾歲"
+     ],
+     "answer": 0,
+     "why": "Come here! 是「過來這裡」。"
+    },
+    {
+     "type": "mc",
+     "q": "Lily 問 that 是什麼，答案是？",
+     "options": [
+      "🪁 風箏",
+      "⚽ 球",
+      "🤖 機器人",
+      "🚗 玩具車"
+     ],
+     "answer": 0,
+     "why": "What's that? It's a kite."
+    },
+    {
+     "type": "mc",
+     "q": "Ben 最後為什麼說 I'm sorry？",
+     "options": [
+      "他不小心弄到東西（Oops!）",
+      "他肚子餓了",
+      "他很生氣",
+      "他今天生日"
+     ],
+     "answer": 0,
+     "why": "Oops! 是「哎呀」，不小心出錯了，所以說 I'm sorry.（對不起）"
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "cat": "聽短文",
+   "passage": "Mom: What's that, Tom?\nTom: It's a car. It's my car.\nMom: How old are you, Tom?\nTom: I'm eight.\nMom: Here you are. Happy birthday!\nTom: Thank you, Mom!",
+   "listen": "Mom: What's that, Tom?\nTom: It's a car. It's my car.\nMom: How old are you, Tom?\nTom: I'm eight.\nMom: Here you are. Happy birthday!\nTom: Thank you, Mom!",
+   "items": [
+    {
+     "type": "mc",
+     "q": "Tom 說 that 是什麼？",
+     "options": [
+      "🚗 玩具車",
+      "🪁 風箏",
+      "🪆 洋娃娃",
+      "🪀 溜溜球"
+     ],
+     "answer": 0,
+     "why": "It's a car. 是玩具車。"
+    },
+    {
+     "type": "mc",
+     "q": "Tom 幾歲？",
+     "options": [
+      "8 歲",
+      "9 歲",
+      "10 歲",
+      "6 歲"
+     ],
+     "answer": 0,
+     "why": "I'm eight."
+    },
+    {
+     "type": "mc",
+     "q": "今天是什麼日子？",
+     "options": [
+      "Tom 的生日",
+      "聖誕節",
+      "開學日",
+      "媽媽的生日"
+     ],
+     "answer": 0,
+     "why": "Happy birthday! 是「生日快樂」。"
+    },
+    {
+     "type": "tf",
+     "q": "媽媽給 Tom 東西時說 Here you are.",
+     "answer": true,
+     "why": "Here you are. 是「給你」。"
+    }
+   ]
   }
  ]
 }

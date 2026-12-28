@@ -82,32 +82,32 @@
     {
      "word": "Uu",
      "meaning": "例如 umbrella、up",
-     "say": "U. umbrella. up."
+     "say": "U / umbrella / up"
     },
     {
      "word": "Vv",
      "meaning": "例如 van、vest",
-     "say": "V. van. vest."
+     "say": "V / van / vest"
     },
     {
      "word": "Ww",
      "meaning": "例如 water、window",
-     "say": "W. water. window."
+     "say": "W / water / window"
     },
     {
      "word": "Xx",
      "meaning": "例如 box、six",
-     "say": "X. box. six."
+     "say": "X / box / six"
     },
     {
      "word": "Yy",
      "meaning": "例如 yellow、yo-yo",
-     "say": "Y. yellow. yo-yo."
+     "say": "Y / yellow / yo-yo"
     },
     {
      "word": "Zz",
      "meaning": "例如 zoo、zebra",
-     "say": "Z. zoo. zebra."
+     "say": "Z / zoo / zebra"
     }
    ]
   },
@@ -778,6 +778,144 @@
    "answer": 0,
    "why": "box 是 b-o-x，最後是 Xx。Xx 常常出現在字的最後面，像 six、fox。",
    "listen": "box"
+  },
+  {
+   "type": "group",
+   "cat": "聽短文",
+   "passage": "Look at my toys.\nThis is my kite. It's red.\nThis is my yo-yo. It's yellow.\nAnd this is my doll. It's pink.\nI'm happy!",
+   "listen": "Look at my toys.\nThis is my kite. It's red.\nThis is my yo-yo. It's yellow.\nAnd this is my doll. It's pink.\nI'm happy!",
+   "items": [
+    {
+     "type": "mc",
+     "q": "風箏是什麼顏色？",
+     "options": [
+      "🔴 紅色",
+      "🟡 黃色",
+      "🌸 粉紅色",
+      "🔵 藍色"
+     ],
+     "answer": 0,
+     "why": "This is my kite. It's red."
+    },
+    {
+     "type": "mc",
+     "q": "黃色的是哪一個玩具？",
+     "options": [
+      "🪀 溜溜球",
+      "🪁 風箏",
+      "🪆 洋娃娃",
+      "🤖 機器人"
+     ],
+     "answer": 0,
+     "why": "This is my yo-yo. It's yellow."
+    },
+    {
+     "type": "mc",
+     "q": "洋娃娃是什麼顏色？",
+     "options": [
+      "🌸 粉紅色",
+      "🟣 紫色",
+      "🔴 紅色",
+      "🟢 綠色"
+     ],
+     "answer": 0,
+     "why": "It's pink."
+    },
+    {
+     "type": "tf",
+     "q": "說話的人很難過。",
+     "answer": false,
+     "why": "I'm happy! 他很開心。"
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "cat": "聽短文",
+   "passage": "Teacher: What color is it, Kevin?\nKevin: It's green.\nTeacher: Try again.\nKevin: It's blue!\nTeacher: Yes! Good job!",
+   "listen": "Teacher: What color is it, Kevin?\nKevin: It's green.\nTeacher: Try again.\nKevin: It's blue!\nTeacher: Yes! Good job!",
+   "items": [
+    {
+     "type": "mc",
+     "q": "Kevin 第一次說什麼顏色？",
+     "options": [
+      "🟢 綠色",
+      "🔵 藍色",
+      "🔴 紅色",
+      "🟡 黃色"
+     ],
+     "answer": 0,
+     "why": "Kevin 先說 It's green.，答錯了。"
+    },
+    {
+     "type": "mc",
+     "q": "老師聽到第一次的答案後說什麼？",
+     "options": [
+      "再試一次",
+      "做得好",
+      "對不起",
+      "過來這裡"
+     ],
+     "answer": 0,
+     "why": "Try again. 是「再試一次」。"
+    },
+    {
+     "type": "mc",
+     "q": "正確的顏色是什麼？",
+     "options": [
+      "🔵 藍色",
+      "🟢 綠色",
+      "🟣 紫色",
+      "🌸 粉紅色"
+     ],
+     "answer": 0,
+     "why": "第二次說 It's blue!，老師說 Yes! Good job!"
+    },
+    {
+     "type": "tf",
+     "q": "最後老師稱讚了 Kevin。",
+     "answer": true,
+     "why": "Good job! 是「做得好」。"
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "cat": "聽短文",
+   "passage": "Mia: What's this, Dad?\nDad: It's a robot.\nMia: What color is it?\nDad: It's purple.\nMia: Purple? Cool!",
+   "listen": "Mia: What's this, Dad?\nDad: It's a robot.\nMia: What color is it?\nDad: It's purple.\nMia: Purple? Cool!",
+   "items": [
+    {
+     "type": "mc",
+     "q": "爸爸拿的是什麼？",
+     "options": [
+      "🤖 機器人",
+      "🚗 玩具車",
+      "⚽ 球",
+      "🪁 風箏"
+     ],
+     "answer": 0,
+     "why": "It's a robot."
+    },
+    {
+     "type": "mc",
+     "q": "它是什麼顏色？",
+     "options": [
+      "🟣 紫色",
+      "🔴 紅色",
+      "🔵 藍色",
+      "🟡 黃色"
+     ],
+     "answer": 0,
+     "why": "It's purple."
+    },
+    {
+     "type": "tf",
+     "q": "問顏色的人是 Mia。",
+     "answer": true,
+     "why": "Mia 問 What color is it?"
+    }
+   ]
   }
  ]
 }

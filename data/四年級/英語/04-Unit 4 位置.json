@@ -70,22 +70,22 @@
     {
      "word": "u",
      "meaning": "短母音，例如 sun、bus、cup",
-     "say": "sun. bus. cup."
+     "say": "sun / bus / cup"
     },
     {
      "word": "u_e",
      "meaning": "長母音，u 念字母 U 的名字，e 不發音，例如 cute、cube、tube",
-     "say": "cute. cube. tube."
+     "say": "cute / cube / tube"
     },
     {
      "word": "cut / cute",
      "meaning": "cut 剪、切；cute 可愛",
-     "say": "cut. cute."
+     "say": "cut / cute"
     },
     {
      "word": "tub / tube",
      "meaning": "tub 浴缸；tube 管子",
-     "say": "tub. tube."
+     "say": "tub / tube"
     }
    ]
   },
@@ -772,6 +772,150 @@
    "answer": 0,
    "why": "chair 有 1 個音節。",
    "listen": "chair"
+  },
+  {
+   "type": "group",
+   "cat": "聽短文",
+   "passage": "Mom: Tim, where's your book?\nTim: It's on the desk.\nMom: Where's your ruler?\nTim: It's in the box.\nMom: And where's Kiki?\nTim: She's under the chair. Meow!",
+   "listen": "Mom: Tim, where's your book?\nTim: It's on the desk.\nMom: Where's your ruler?\nTim: It's in the box.\nMom: And where's Kiki?\nTim: She's under the chair. Meow!",
+   "items": [
+    {
+     "type": "mc",
+     "q": "書在哪裡？",
+     "options": [
+      "在書桌上面",
+      "在書桌下面",
+      "在盒子裡面",
+      "在椅子下面"
+     ],
+     "answer": 0,
+     "why": "It's on the desk."
+    },
+    {
+     "type": "mc",
+     "q": "尺在哪裡？",
+     "options": [
+      "在盒子裡面",
+      "在書桌上面",
+      "在椅子上面",
+      "在盒子下面"
+     ],
+     "answer": 0,
+     "why": "It's in the box."
+    },
+    {
+     "type": "mc",
+     "q": "Kiki 是什麼？在哪裡？",
+     "options": [
+      "一隻貓，在椅子下面",
+      "一隻狗，在椅子上面",
+      "一隻貓，在書桌上面",
+      "一個洋娃娃，在盒子裡"
+     ],
+     "answer": 0,
+     "why": "She's under the chair. Meow!（貓叫聲）"
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "cat": "聽短文",
+   "passage": "Teacher: Earthquake! Get under the desk!\nTeacher: Where's Ben?\nAmy: He's under the desk.\nTeacher: Where's Lily?\nAmy: She's under the desk, too.\nTeacher: Good job, everyone!",
+   "listen": "Teacher: Earthquake! Get under the desk!\nTeacher: Where's Ben?\nAmy: He's under the desk.\nTeacher: Where's Lily?\nAmy: She's under the desk, too.\nTeacher: Good job, everyone!",
+   "items": [
+    {
+     "type": "mc",
+     "q": "地震時老師叫大家躲在哪裡？",
+     "options": [
+      "書桌下面",
+      "書桌上面",
+      "椅子上面",
+      "盒子裡面"
+     ],
+     "answer": 0,
+     "why": "Get under the desk! 躲到書桌下面。"
+    },
+    {
+     "type": "mc",
+     "q": "Ben 在哪裡？",
+     "options": [
+      "在書桌下面",
+      "在椅子上面",
+      "在盒子裡面",
+      "在書桌上面"
+     ],
+     "answer": 0,
+     "why": "He's under the desk."
+    },
+    {
+     "type": "tf",
+     "q": "Lily 也躲在書桌下面。",
+     "answer": true,
+     "why": "She's under the desk, too. too 是「也」。"
+    },
+    {
+     "type": "mc",
+     "q": "最後老師說什麼？",
+     "options": [
+      "大家做得好",
+      "再試一次",
+      "對不起",
+      "過來這裡"
+     ],
+     "answer": 0,
+     "why": "Good job, everyone!"
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "cat": "聽短文",
+   "passage": "Kate: Where's my marker?\nDad: Is it in your bag?\nKate: No, it's not.\nDad: Look! It's under the desk.\nKate: Oh, yes! And my pencil is on the chair. Thank you, Dad!",
+   "listen": "Kate: Where's my marker?\nDad: Is it in your bag?\nKate: No, it's not.\nDad: Look! It's under the desk.\nKate: Oh, yes! And my pencil is on the chair. Thank you, Dad!",
+   "items": [
+    {
+     "type": "mc",
+     "q": "Kate 在找什麼？",
+     "options": [
+      "麥克筆",
+      "鉛筆",
+      "橡皮擦",
+      "書"
+     ],
+     "answer": 0,
+     "why": "Where's my marker?"
+    },
+    {
+     "type": "mc",
+     "q": "麥克筆最後在哪裡找到？",
+     "options": [
+      "在書桌下面",
+      "在書包裡面",
+      "在椅子上面",
+      "在盒子裡面"
+     ],
+     "answer": 0,
+     "why": "It's under the desk."
+    },
+    {
+     "type": "mc",
+     "q": "鉛筆在哪裡？",
+     "options": [
+      "在椅子上面",
+      "在椅子下面",
+      "在書桌上面",
+      "在書包裡面"
+     ],
+     "answer": 0,
+     "why": "my pencil is on the chair."
+    },
+    {
+     "type": "tf",
+     "q": "麥克筆在書包裡面。",
+     "answer": false,
+     "why": "Dad 問 Is it in your bag?，Kate 說 No, it's not."
+    }
+   ]
   }
  ]
 }

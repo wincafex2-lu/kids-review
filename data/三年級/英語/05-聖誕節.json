@@ -308,6 +308,100 @@
    "answer": 0,
    "why": "What color is it? It's yellow. 星星是黃色的。",
    "listen": "What's that? It's a star. What color is it? It's yellow."
+  },
+  {
+   "type": "group",
+   "cat": "聽短文",
+   "passage": "Merry Christmas!\nLook at the Christmas tree. It's green.\nWhat's that? It's a star. It's yellow.\nSanta Claus is here!\nThis is a gift for me. It's red.",
+   "listen": "Merry Christmas!\nLook at the Christmas tree. It's green.\nWhat's that? It's a star. It's yellow.\nSanta Claus is here!\nThis is a gift for me. It's red.",
+   "items": [
+    {
+     "type": "mc",
+     "q": "聖誕樹是什麼顏色？",
+     "options": [
+      "🟢 綠色",
+      "🔴 紅色",
+      "🟡 黃色",
+      "🔵 藍色"
+     ],
+     "answer": 0,
+     "why": "Look at the Christmas tree. It's green."
+    },
+    {
+     "type": "mc",
+     "q": "黃色的是什麼？",
+     "options": [
+      "⭐ 星星",
+      "🔔 鈴鐺",
+      "🎁 禮物",
+      "⛄ 雪人"
+     ],
+     "answer": 0,
+     "why": "It's a star. It's yellow."
+    },
+    {
+     "type": "mc",
+     "q": "禮物是什麼顏色？",
+     "options": [
+      "🔴 紅色",
+      "🟢 綠色",
+      "🟣 紫色",
+      "🌸 粉紅色"
+     ],
+     "answer": 0,
+     "why": "This is a gift for me. It's red."
+    },
+    {
+     "type": "tf",
+     "q": "聖誕老公公來了。",
+     "answer": true,
+     "why": "Santa Claus is here! 聖誕老公公在這裡！"
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "cat": "聽短文",
+   "passage": "Amy: Merry Christmas, Ben!\nBen: Merry Christmas, Amy!\nAmy: Here you are. It's a gift.\nBen: Thank you! What's this? It's a bell!\nAmy: You're welcome.",
+   "listen": "Amy: Merry Christmas, Ben!\nBen: Merry Christmas, Amy!\nAmy: Here you are. It's a gift.\nBen: Thank you! What's this? It's a bell!\nAmy: You're welcome.",
+   "items": [
+    {
+     "type": "mc",
+     "q": "Amy 送 Ben 什麼？",
+     "options": [
+      "🎁 禮物",
+      "⭐ 星星",
+      "🎄 聖誕樹",
+      "⛄ 雪人"
+     ],
+     "answer": 0,
+     "why": "Here you are. It's a gift."
+    },
+    {
+     "type": "mc",
+     "q": "禮物打開後是什麼？",
+     "options": [
+      "🔔 鈴鐺",
+      "⭐ 星星",
+      "🪀 溜溜球",
+      "🪆 洋娃娃"
+     ],
+     "answer": 0,
+     "why": "It's a bell!"
+    },
+    {
+     "type": "mc",
+     "q": "Ben 說 Thank you!，Amy 怎麼回答？",
+     "options": [
+      "You're welcome.",
+      "I'm sorry.",
+      "Try again.",
+      "Come here."
+     ],
+     "answer": 0,
+     "why": "別人說謝謝，回答 You're welcome.（不客氣）"
+    }
+   ]
   }
  ]
 }

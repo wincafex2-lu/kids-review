@@ -23,12 +23,12 @@ let confirmClear = false;
 const baseName = f => f.split('/').pop().replace(/\.json$/, '');
 function loadUnit(meta) {
   if (!unitCache.has(meta.file)) {
-    unitCache.set(meta.file, KR.loadUnitFile(meta.file).then(u => {
+    unitCache.set(meta.file, Promise.all([KR.loadUnitFile(meta.file), meta.audio ? KR.loadAudioPack(meta.file) : null]).then(([u]) => {
       u.meta = meta;
       // 抽題單位：一般題目一題一個；題組整組一起抽
       u.draws = (u.questions || []).map((q, i) => {
         const key = `${meta.file}#${i}`;
-        if (q.type === 'group') return (q.items || []).map((s, j) => ({ ...s, key: `${key}.${j}`, cat: catOf(q), passage: q.passage, groupKey: key, unit: u }));
+        if (q.type === 'group') return (q.items || []).map((s, j) => ({ ...s, key: `${key}.${j}`, cat: catOf(q), passage: q.passage, groupKey: key, unit: u, ...(q.listen ? { listen: q.listen } : {}) }));
         return [{ ...q, key, cat: catOf(q), unit: u }];
       });
       return u;
@@ -126,7 +126,7 @@ const sayButton = (text, label = '聽') => `<button class="say-button" data-say=
 function listenMarkup(q) {
   if (!q.listen) return '';
   const ok = KR.canSay();
-  return `<div class="listen-bar"><button class="listen-play" data-say="${esc(q.listen)}" ${ok ? '' : 'disabled'}><span aria-hidden="true">🔊</span>播放</button><button class="listen-slow" data-say="${esc(q.listen)}" data-slow="1" ${ok ? '' : 'disabled'}><span aria-hidden="true">🐢</span>慢慢念</button>${run.submitted ? `<p class="listen-text" lang="en">聽到的是：<strong>${esc(q.listen)}</strong></p>` : ''}${ok ? '' : '<p class="listen-text">這個瀏覽器不能朗讀英文，請換 Chrome、Safari 或 Edge。</p>'}</div>`;
+  return `<div class="listen-bar"><button class="listen-play" data-say="${esc(q.listen)}" ${ok ? '' : 'disabled'}><span aria-hidden="true">🔊</span>播放</button><button class="listen-slow" data-say="${esc(q.listen)}" data-slow="1" ${ok ? '' : 'disabled'}><span aria-hidden="true">🐢</span>慢慢念</button>${run.submitted && !q.passage ? `<p class="listen-text" lang="en">聽到的是：<strong>${esc(q.listen)}</strong></p>` : ''}${ok ? '' : '<p class="listen-text">這個瀏覽器不能朗讀英文，請換 Chrome、Safari 或 Edge。</p>'}</div>`;
 }
 // 例詞與解釋：意思欄若寫成「詞：解釋。詞：解釋。」就每個例詞配一行解釋；否則例詞標籤＋整段意思
 function exampleRows(words, meaning) {
@@ -259,7 +259,9 @@ function questionMarkup() {
   const head = `<div class="math-progress"><span>${run.kind === 'wrong' ? '錯題重練' : run.kind === 'exam' ? '模擬考' : esc(practice.filter === 'mix' ? '綜合' : practice.filter)} · 第 ${run.pos + 1} / ${n} 題</span><span>已答對 ${run.score} 題</span></div>
     <div class="progress-track" role="progressbar" aria-label="練習進度" aria-valuemin="0" aria-valuemax="${n}" aria-valuenow="${done}"><span style="width:${done / n * 100}%"></span></div>`;
   const tags = `<p class="math-tags"><span>${esc(q.unit.title)}</span><span>${esc(q.cat)}</span>${q.type === 'fix' ? '<span>點錯字 → 選正字</span>' : ''}</p>`;
-  const ctx = q.passage ? `<div class="exam-context"><strong>${esc(q.cat)}</strong><p>${esc(q.passage)}</p></div>` : q.context ? `<div class="exam-context"><strong>題目資料</strong><p>${esc(q.context)}</p></div>` : '';
+  // 聽短文：作答前不顯示文章，只能用聽的；答完才看到原文
+  const ctx = q.passage && q.listen && !run.submitted ? `<div class="exam-context"><strong>${esc(q.cat)}</strong><p>先按「播放」聽一段英文，再回答問題。聽不清楚可以再聽一次，或按「慢慢念」。</p></div>`
+    : q.passage ? `<div class="exam-context"><strong>${esc(q.listen ? '聽到的內容' : q.cat)}</strong><p ${q.listen ? 'lang="en"' : ''}>${esc(q.passage)}</p></div>` : q.context ? `<div class="exam-context"><strong>題目資料</strong><p>${esc(q.context)}</p></div>` : '';
   let main = '';
   if (q.type === 'fix') main = fixMarkup(q);
   else {
@@ -355,7 +357,10 @@ function pickFix(oi) {
   renderPractice().then(() => $('#feedback')?.focus());
 }
 // 換到聽力題時自動播一次（手機要先點過畫面才會出聲，所以只在按「下一題」後自動播）
-const autoListen = () => { const q = run?.questions[run.pos]; if (q?.listen && !run.done && !run.submitted) KR.say(q.listen); };
+const autoListen = () => {
+  const q = run?.questions[run.pos], prev = run?.questions[run.pos - 1];
+  if (q?.listen && !run.done && !run.submitted && !(q.groupKey && prev?.groupKey === q.groupKey)) KR.say(q.listen);
+};
 function nextQ() {
   if (run.pos + 1 >= run.questions.length) run.done = true;
   else { run.pos++; run.selected = null; run.submitted = false; run.fixFound = false; run.fixMiss = null; }

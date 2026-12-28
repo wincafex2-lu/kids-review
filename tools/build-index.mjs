@@ -27,7 +27,7 @@ function checkQuestion(file, q, where, inGroup) {
   if (!TYPES.includes(q.type)) return err(file, `${where} 的 type 必須是 ${TYPES.join('/')}，現在是「${q.type}」`);
   if (inGroup && (q.type === 'group' || q.type === 'fix')) return err(file, `${where} 題組裡只能放 mc 或 tf`);
   if (q.listen !== undefined && (typeof q.listen !== 'string' || !q.listen.trim())) err(file, `${where} listen 要寫要念出來的英文句子（文字）`);
-  if (q.listen !== undefined && !['mc', 'tf'].includes(q.type)) err(file, `${where} 只有 mc、tf 可以加 listen`);
+  if (q.listen !== undefined && q.type === 'fix') err(file, `${where} 改錯字不能加 listen`);
   if (q.type === 'mc') {
     if (!q.q) err(file, `${where} 缺少題目 q`);
     if (!Array.isArray(q.options) || q.options.length < 2) return err(file, `${where} options 至少要 2 個選項`);
@@ -87,6 +87,8 @@ for (const path of await walk(DATA)) {
     file, title: u.title || fname, order: u.order ?? (m ? Number(m[1]) : 999),
     source: u.source || '', term: u.term || '', subtitle: u.subtitle || '',
     reviewBlocks: (u.review || []).length, questions: n, cats: counts,
+    // 英語聽力的語音包：data/年級/科目/_audio/同檔名.json（tools/make-audio.py 產生）
+    ...(await stat(join(DATA, grade, subject, '_audio', fname)).then(() => ({ audio: true }), () => ({}))),
   });
 }
 
