@@ -1,0 +1,921 @@
+{
+ "title": "Unit 4 位置（Where's the eraser?）",
+ "source": "康軒 Wonder World 第3冊（四上）",
+ "subtitle": "in／on／under、問東西在哪裡、短母音 u 和長母音 u_e、音節",
+ "term": "期末",
+ "note": "按 🔊 聽發音，🐢 是慢速。聽力題會自動念一次，可以重複聽。",
+ "review": [
+  {
+   "kind": "words",
+   "heading": "單字：位置和地方",
+   "items": [
+    {
+     "word": "in",
+     "meaning": "在……裡面",
+     "say": true
+    },
+    {
+     "word": "on",
+     "meaning": "在……上面",
+     "say": true
+    },
+    {
+     "word": "under",
+     "meaning": "在……下面",
+     "say": true
+    },
+    {
+     "word": "box",
+     "meaning": "📦 盒子",
+     "say": true
+    },
+    {
+     "word": "chair",
+     "meaning": "🪑 椅子",
+     "say": true
+    },
+    {
+     "word": "desk",
+     "meaning": "書桌",
+     "say": true
+    }
+   ]
+  },
+  {
+   "kind": "words",
+   "heading": "句型",
+   "items": [
+    {
+     "word": "Where's the eraser?",
+     "meaning": "橡皮擦在哪裡？",
+     "say": true,
+     "example": "It's under the chair."
+    },
+    {
+     "word": "It's on the desk.",
+     "meaning": "它在書桌上面。",
+     "say": true
+    },
+    {
+     "word": "It's in the box.",
+     "meaning": "它在盒子裡面。",
+     "say": true
+    }
+   ]
+  },
+  {
+   "kind": "words",
+   "heading": "發音：短母音 u 和長母音 u_e",
+   "items": [
+    {
+     "word": "u",
+     "meaning": "短母音，例如 sun、bus、cup",
+     "say": "sun / bus / cup"
+    },
+    {
+     "word": "u_e",
+     "meaning": "長母音，u 念字母 U 的名字，e 不發音，例如 cute、cube、tube",
+     "say": "cute / cube / tube"
+    },
+    {
+     "word": "cut / cute",
+     "meaning": "cut 剪、切；cute 可愛",
+     "say": "cut / cute"
+    },
+    {
+     "word": "tub / tube",
+     "meaning": "tub 浴缸；tube 管子",
+     "say": "tub / tube"
+    }
+   ]
+  },
+  {
+   "kind": "words",
+   "heading": "音節：拍手數一數",
+   "items": [
+    {
+     "word": "box",
+     "meaning": "1 個音節",
+     "say": "box"
+    },
+    {
+     "word": "pen-cil",
+     "meaning": "2 個音節",
+     "say": "pencil"
+    },
+    {
+     "word": "e-ra-ser",
+     "meaning": "3 個音節",
+     "say": "eraser"
+    }
+   ]
+  },
+  {
+   "kind": "points",
+   "heading": "聽力小提醒",
+   "items": [
+    "in 裡面、on 上面、under 下面，聽到時先抓這三個字。",
+    "Where's 是 Where is 的縮寫，問「在哪裡？」。",
+    "位置的後面是地方：in the box、on the desk、under the chair。"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "type": "mc",
+   "cat": "聽單字",
+   "q": "聽一聽，選出聽到的東西。",
+   "options": [
+    "在……裡面",
+    "在……下面",
+    "在……上面",
+    "🪑 椅子"
+   ],
+   "answer": 0,
+   "why": "聽到的是「in」，意思是在……裡面。",
+   "listen": "in"
+  },
+  {
+   "type": "mc",
+   "cat": "聽單字",
+   "q": "聽一聽，選出聽到的東西。",
+   "options": [
+    "在……上面",
+    "書桌",
+    "在……裡面",
+    "🪑 椅子"
+   ],
+   "answer": 0,
+   "why": "聽到的是「on」，意思是在……上面。",
+   "listen": "on"
+  },
+  {
+   "type": "mc",
+   "cat": "聽單字",
+   "q": "聽一聽，選出聽到的東西。",
+   "options": [
+    "在……下面",
+    "在……上面",
+    "書桌",
+    "🪑 椅子"
+   ],
+   "answer": 0,
+   "why": "聽到的是「under」，意思是在……下面。",
+   "listen": "under"
+  },
+  {
+   "type": "mc",
+   "cat": "聽單字",
+   "q": "聽一聽，選出聽到的東西。",
+   "options": [
+    "📦 盒子",
+    "在……下面",
+    "在……裡面",
+    "書桌"
+   ],
+   "answer": 0,
+   "why": "聽到的是「box」，意思是盒子。",
+   "listen": "box"
+  },
+  {
+   "type": "mc",
+   "cat": "聽單字",
+   "q": "聽一聽，選出聽到的東西。",
+   "options": [
+    "🪑 椅子",
+    "在……上面",
+    "📦 盒子",
+    "在……裡面"
+   ],
+   "answer": 0,
+   "why": "聽到的是「chair」，意思是椅子。",
+   "listen": "chair"
+  },
+  {
+   "type": "mc",
+   "cat": "聽單字",
+   "q": "聽一聽，選出聽到的東西。",
+   "options": [
+    "書桌",
+    "在……裡面",
+    "📦 盒子",
+    "🪑 椅子"
+   ],
+   "answer": 0,
+   "why": "聽到的是「desk」，意思是書桌。",
+   "listen": "desk"
+  },
+  {
+   "type": "mc",
+   "cat": "聽音選字",
+   "q": "聽一聽，選出聽到的英文。",
+   "options": [
+    "in",
+    "box",
+    "on",
+    "under"
+   ],
+   "answer": 0,
+   "why": "念的是「in」（在……裡面）。",
+   "listen": "in"
+  },
+  {
+   "type": "mc",
+   "cat": "聽音選字",
+   "q": "聽一聽，選出聽到的英文。",
+   "options": [
+    "on",
+    "box",
+    "desk",
+    "under"
+   ],
+   "answer": 0,
+   "why": "念的是「on」（在……上面）。",
+   "listen": "on"
+  },
+  {
+   "type": "mc",
+   "cat": "聽音選字",
+   "q": "聽一聽，選出聽到的英文。",
+   "options": [
+    "under",
+    "desk",
+    "in",
+    "box"
+   ],
+   "answer": 0,
+   "why": "念的是「under」（在……下面）。",
+   "listen": "under"
+  },
+  {
+   "type": "mc",
+   "cat": "聽音選字",
+   "q": "聽一聽，選出聽到的英文。",
+   "options": [
+    "box",
+    "under",
+    "desk",
+    "in"
+   ],
+   "answer": 0,
+   "why": "念的是「box」（盒子）。",
+   "listen": "box"
+  },
+  {
+   "type": "mc",
+   "cat": "聽音選字",
+   "q": "聽一聽，選出聽到的英文。",
+   "options": [
+    "chair",
+    "on",
+    "under",
+    "box"
+   ],
+   "answer": 0,
+   "why": "念的是「chair」（椅子）。",
+   "listen": "chair"
+  },
+  {
+   "type": "mc",
+   "cat": "聽音選字",
+   "q": "聽一聽，選出聽到的英文。",
+   "options": [
+    "desk",
+    "in",
+    "chair",
+    "box"
+   ],
+   "answer": 0,
+   "why": "念的是「desk」（書桌）。",
+   "listen": "desk"
+  },
+  {
+   "type": "mc",
+   "cat": "聽句子",
+   "q": "聽一聽，橡皮擦在哪裡？",
+   "options": [
+    "在椅子上面",
+    "在椅子裡面",
+    "在椅子下面",
+    "在書桌上面"
+   ],
+   "answer": 0,
+   "why": "\"It's on the chair.\" 是「在椅子上面」。",
+   "listen": "Where's the eraser? It's on the chair."
+  },
+  {
+   "type": "mc",
+   "cat": "聽句子",
+   "q": "聽一聽，鉛筆在哪裡？",
+   "options": [
+    "在盒子上面",
+    "在盒子裡面",
+    "在盒子下面",
+    "在椅子上面"
+   ],
+   "answer": 0,
+   "why": "\"It's on the box.\" 是「在盒子上面」。",
+   "listen": "Where's the pencil? It's on the box."
+  },
+  {
+   "type": "mc",
+   "cat": "聽句子",
+   "q": "聽一聽，尺在哪裡？",
+   "options": [
+    "在椅子下面",
+    "在椅子裡面",
+    "在椅子上面",
+    "在盒子下面"
+   ],
+   "answer": 0,
+   "why": "\"It's under the chair.\" 是「在椅子下面」。",
+   "listen": "Where's the ruler? It's under the chair."
+  },
+  {
+   "type": "mc",
+   "cat": "聽句子",
+   "q": "聽一聽，橡皮擦在哪裡？",
+   "options": [
+    "在盒子上面",
+    "在盒子裡面",
+    "在盒子下面",
+    "在椅子上面"
+   ],
+   "answer": 0,
+   "why": "\"It's on the box.\" 是「在盒子上面」。",
+   "listen": "Where's the eraser? It's on the box."
+  },
+  {
+   "type": "mc",
+   "cat": "聽句子",
+   "q": "聽一聽，原子筆在哪裡？",
+   "options": [
+    "在椅子上面",
+    "在椅子裡面",
+    "在椅子下面",
+    "在書桌上面"
+   ],
+   "answer": 0,
+   "why": "\"It's on the chair.\" 是「在椅子上面」。",
+   "listen": "Where's the pen? It's on the chair."
+  },
+  {
+   "type": "mc",
+   "cat": "聽句子",
+   "q": "聽一聽，尺在哪裡？",
+   "options": [
+    "在盒子上面",
+    "在盒子裡面",
+    "在盒子下面",
+    "在書桌上面"
+   ],
+   "answer": 0,
+   "why": "\"It's on the box.\" 是「在盒子上面」。",
+   "listen": "Where's the ruler? It's on the box."
+  },
+  {
+   "type": "mc",
+   "cat": "聽句子",
+   "q": "聽一聽，尺在哪裡？",
+   "options": [
+    "在書桌裡面",
+    "在書桌上面",
+    "在書桌下面",
+    "在椅子裡面"
+   ],
+   "answer": 0,
+   "why": "\"It's in the desk.\" 是「在書桌裡面」。",
+   "listen": "Where's the ruler? It's in the desk."
+  },
+  {
+   "type": "mc",
+   "cat": "聽句子",
+   "q": "聽一聽，原子筆在哪裡？",
+   "options": [
+    "在盒子上面",
+    "在盒子裡面",
+    "在盒子下面",
+    "在書桌上面"
+   ],
+   "answer": 0,
+   "why": "\"It's on the box.\" 是「在盒子上面」。",
+   "listen": "Where's the pen? It's on the box."
+  },
+  {
+   "type": "tf",
+   "cat": "聽力是非",
+   "q": "看圖，聽到的句子和圖一樣嗎？",
+   "answer": false,
+   "why": "聽到「under the box」，是在盒子下面；圖是在盒子裡面。",
+   "listen": "Where's the ruler? It's under the box.",
+   "context": "圖：尺在盒子裡面"
+  },
+  {
+   "type": "tf",
+   "cat": "聽力是非",
+   "q": "看圖，聽到的句子和圖一樣嗎？",
+   "answer": false,
+   "why": "聽到「in the box」，是在盒子裡面；圖是在盒子下面。",
+   "listen": "Where's the ruler? It's in the box.",
+   "context": "圖：尺在盒子下面"
+  },
+  {
+   "type": "tf",
+   "cat": "聽力是非",
+   "q": "看圖，聽到的句子和圖一樣嗎？",
+   "answer": false,
+   "why": "聽到「in the box」，是在盒子裡面；圖是在盒子下面。",
+   "listen": "Where's the pencil? It's in the box.",
+   "context": "圖：鉛筆在盒子下面"
+  },
+  {
+   "type": "tf",
+   "cat": "聽力是非",
+   "q": "看圖，聽到的句子和圖一樣嗎？",
+   "answer": false,
+   "why": "聽到「in the box」，是在盒子裡面；圖是在盒子上面。",
+   "listen": "Where's the marker? It's in the box.",
+   "context": "圖：麥克筆在盒子上面"
+  },
+  {
+   "type": "tf",
+   "cat": "聽力是非",
+   "q": "看圖，聽到的句子和圖一樣嗎？",
+   "answer": true,
+   "why": "聽到「in the desk」，是在書桌裡面；圖是在書桌裡面。",
+   "listen": "Where's the pencil? It's in the desk.",
+   "context": "圖：鉛筆在書桌裡面"
+  },
+  {
+   "type": "tf",
+   "cat": "聽力是非",
+   "q": "看圖，聽到的句子和圖一樣嗎？",
+   "answer": true,
+   "why": "聽到「in the desk」，是在書桌裡面；圖是在書桌裡面。",
+   "listen": "Where's the pen? It's in the desk.",
+   "context": "圖：原子筆在書桌裡面"
+  },
+  {
+   "type": "mc",
+   "cat": "聽問句選回答",
+   "q": "聽一聽，選出最適合的回答。",
+   "options": [
+    "It's on the desk.",
+    "Yes, it is.",
+    "It's a desk.",
+    "It's cloudy."
+   ],
+   "answer": 0,
+   "why": "問「在哪裡？」，要回答位置。",
+   "listen": "Where's the ruler?",
+   "speakOptions": true
+  },
+  {
+   "type": "mc",
+   "cat": "聽問句選回答",
+   "q": "聽一聽，選出最適合的回答。",
+   "options": [
+    "It's in the box.",
+    "No, it's not.",
+    "It's a box.",
+    "It's ten o'clock."
+   ],
+   "answer": 0,
+   "why": "Where's…? 問位置，回答 It's ＋in/on/under＋地方。",
+   "listen": "Where's the marker?",
+   "speakOptions": true
+  },
+  {
+   "type": "mc",
+   "cat": "聽問句選回答",
+   "q": "聽一聽，選出最適合的回答。",
+   "options": [
+    "No, it's not.",
+    "It's under the chair.",
+    "No, I'm not.",
+    "It's a pen."
+   ],
+   "answer": 0,
+   "why": "Is this your…? 用 Yes, it is. / No, it's not. 回答。（Unit 3 複習）",
+   "listen": "Is this your eraser?",
+   "speakOptions": true
+  },
+  {
+   "type": "mc",
+   "cat": "聽句子",
+   "q": "地震演練時，老師說要躲到哪裡？",
+   "options": [
+    "書桌下面",
+    "書桌上面",
+    "盒子裡面",
+    "椅子上面"
+   ],
+   "answer": 0,
+   "why": "under the desk 是「在書桌下面」。地震時要躲在桌子下，保護頭部。",
+   "listen": "Get under the desk."
+  },
+  {
+   "type": "mc",
+   "cat": "發音",
+   "q": "聽一聽，選出聽到的字。",
+   "options": [
+    "cub",
+    "cube"
+   ],
+   "answer": 0,
+   "why": "cub 的 u 是短母音（像 sun、bus 的 u）。",
+   "listen": "cub"
+  },
+  {
+   "type": "mc",
+   "cat": "發音",
+   "q": "聽一聽，選出聽到的字。",
+   "options": [
+    "cube",
+    "cub"
+   ],
+   "answer": 0,
+   "why": "cube 的 u 是長母音（念字母 U 的名字），後面有不發音的 e。",
+   "listen": "cube"
+  },
+  {
+   "type": "mc",
+   "cat": "發音",
+   "q": "聽一聽，選出聽到的字。",
+   "options": [
+    "cut",
+    "cute"
+   ],
+   "answer": 0,
+   "why": "cut 的 u 是短母音（像 sun、bus 的 u）。",
+   "listen": "cut"
+  },
+  {
+   "type": "mc",
+   "cat": "發音",
+   "q": "聽一聽，選出聽到的字。",
+   "options": [
+    "cute",
+    "cut"
+   ],
+   "answer": 0,
+   "why": "cute 的 u 是長母音（念字母 U 的名字），後面有不發音的 e。",
+   "listen": "cute"
+  },
+  {
+   "type": "mc",
+   "cat": "發音",
+   "q": "聽一聽，選出聽到的字。",
+   "options": [
+    "tub",
+    "tube"
+   ],
+   "answer": 0,
+   "why": "tub 的 u 是短母音（像 sun、bus 的 u）。",
+   "listen": "tub"
+  },
+  {
+   "type": "mc",
+   "cat": "發音",
+   "q": "聽一聽，選出聽到的字。",
+   "options": [
+    "tube",
+    "tub"
+   ],
+   "answer": 0,
+   "why": "tube 的 u 是長母音（念字母 U 的名字），後面有不發音的 e。",
+   "listen": "tube"
+  },
+  {
+   "type": "mc",
+   "cat": "發音",
+   "q": "聽一聽，選出聽到的字。",
+   "options": [
+    "us",
+    "use"
+   ],
+   "answer": 0,
+   "why": "us 的 u 是短母音（像 sun、bus 的 u）。",
+   "listen": "us"
+  },
+  {
+   "type": "mc",
+   "cat": "發音",
+   "q": "聽一聽，選出聽到的字。",
+   "options": [
+    "use",
+    "us"
+   ],
+   "answer": 0,
+   "why": "use 的 u 是長母音（念字母 U 的名字），後面有不發音的 e。",
+   "listen": "use"
+  },
+  {
+   "type": "mc",
+   "cat": "發音",
+   "q": "聽一聽，這個字的 u 是短母音還是長母音？",
+   "options": [
+    "短母音 u（像 sun）",
+    "長母音 u_e（像 cute）"
+   ],
+   "answer": 0,
+   "why": "sun 的 u 是短母音。",
+   "listen": "sun"
+  },
+  {
+   "type": "mc",
+   "cat": "發音",
+   "q": "聽一聽，這個字的 u 是短母音還是長母音？",
+   "options": [
+    "長母音 u_e（像 cute）",
+    "短母音 u（像 sun）"
+   ],
+   "answer": 0,
+   "why": "cube 的 u 是長母音。",
+   "listen": "cube"
+  },
+  {
+   "type": "mc",
+   "cat": "發音",
+   "q": "聽一聽，這個字的 u 是短母音還是長母音？",
+   "options": [
+    "短母音 u（像 sun）",
+    "長母音 u_e（像 cute）"
+   ],
+   "answer": 0,
+   "why": "bus 的 u 是短母音。",
+   "listen": "bus"
+  },
+  {
+   "type": "mc",
+   "cat": "發音",
+   "q": "聽一聽，這個字的 u 是短母音還是長母音？",
+   "options": [
+    "長母音 u_e（像 cute）",
+    "短母音 u（像 sun）"
+   ],
+   "answer": 0,
+   "why": "mule 的 u 是長母音。",
+   "listen": "mule"
+  },
+  {
+   "type": "mc",
+   "cat": "發音",
+   "q": "聽一聽，這個字的 u 是短母音還是長母音？",
+   "options": [
+    "短母音 u（像 sun）",
+    "長母音 u_e（像 cute）"
+   ],
+   "answer": 0,
+   "why": "cup 的 u 是短母音。",
+   "listen": "cup"
+  },
+  {
+   "type": "mc",
+   "cat": "發音",
+   "q": "聽一聽，這個字的 u 是短母音還是長母音？",
+   "options": [
+    "長母音 u_e（像 cute）",
+    "短母音 u（像 sun）"
+   ],
+   "answer": 0,
+   "why": "June 的 u 是長母音。",
+   "listen": "June"
+  },
+  {
+   "type": "mc",
+   "cat": "發音",
+   "q": "聽一聽，這個字有幾個音節（拍手幾下）？",
+   "options": [
+    "1 個",
+    "2 個",
+    "3 個"
+   ],
+   "answer": 0,
+   "why": "box 有 1 個音節。",
+   "listen": "box"
+  },
+  {
+   "type": "mc",
+   "cat": "發音",
+   "q": "聽一聽，這個字有幾個音節（拍手幾下）？",
+   "options": [
+    "1 個",
+    "2 個",
+    "3 個"
+   ],
+   "answer": 0,
+   "why": "desk 有 1 個音節。",
+   "listen": "desk"
+  },
+  {
+   "type": "mc",
+   "cat": "發音",
+   "q": "聽一聽，這個字有幾個音節（拍手幾下）？",
+   "options": [
+    "2 個",
+    "1 個",
+    "3 個"
+   ],
+   "answer": 0,
+   "why": "pencil 有 2 個音節。",
+   "listen": "pencil"
+  },
+  {
+   "type": "mc",
+   "cat": "發音",
+   "q": "聽一聽，這個字有幾個音節（拍手幾下）？",
+   "options": [
+    "2 個",
+    "1 個",
+    "3 個"
+   ],
+   "answer": 0,
+   "why": "under 有 2 個音節。",
+   "listen": "under"
+  },
+  {
+   "type": "mc",
+   "cat": "發音",
+   "q": "聽一聽，這個字有幾個音節（拍手幾下）？",
+   "options": [
+    "3 個",
+    "1 個",
+    "2 個"
+   ],
+   "answer": 0,
+   "why": "eraser 有 3 個音節。",
+   "listen": "eraser"
+  },
+  {
+   "type": "mc",
+   "cat": "發音",
+   "q": "聽一聽，這個字有幾個音節（拍手幾下）？",
+   "options": [
+    "2 個",
+    "1 個",
+    "3 個"
+   ],
+   "answer": 0,
+   "why": "ruler 有 2 個音節。",
+   "listen": "ruler"
+  },
+  {
+   "type": "mc",
+   "cat": "發音",
+   "q": "聽一聽，這個字有幾個音節（拍手幾下）？",
+   "options": [
+    "1 個",
+    "2 個",
+    "3 個"
+   ],
+   "answer": 0,
+   "why": "chair 有 1 個音節。",
+   "listen": "chair"
+  },
+  {
+   "type": "group",
+   "cat": "聽短文",
+   "passage": "Mom: Tim, where's your book?\nTim: It's on the desk.\nMom: Where's your ruler?\nTim: It's in the box.\nMom: And where's Kiki?\nTim: She's under the chair. Meow!",
+   "listen": "Mom: Tim, where's your book?\nTim: It's on the desk.\nMom: Where's your ruler?\nTim: It's in the box.\nMom: And where's Kiki?\nTim: She's under the chair. Meow!",
+   "items": [
+    {
+     "type": "mc",
+     "q": "書在哪裡？",
+     "options": [
+      "在書桌上面",
+      "在書桌下面",
+      "在盒子裡面",
+      "在椅子下面"
+     ],
+     "answer": 0,
+     "why": "It's on the desk."
+    },
+    {
+     "type": "mc",
+     "q": "尺在哪裡？",
+     "options": [
+      "在盒子裡面",
+      "在書桌上面",
+      "在椅子上面",
+      "在盒子下面"
+     ],
+     "answer": 0,
+     "why": "It's in the box."
+    },
+    {
+     "type": "mc",
+     "q": "Kiki 是什麼？在哪裡？",
+     "options": [
+      "一隻貓，在椅子下面",
+      "一隻狗，在椅子上面",
+      "一隻貓，在書桌上面",
+      "一個洋娃娃，在盒子裡"
+     ],
+     "answer": 0,
+     "why": "She's under the chair. Meow!（貓叫聲）"
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "cat": "聽短文",
+   "passage": "Teacher: Earthquake! Get under the desk!\nTeacher: Where's Ben?\nAmy: He's under the desk.\nTeacher: Where's Lily?\nAmy: She's under the desk, too.\nTeacher: Good job, everyone!",
+   "listen": "Teacher: Earthquake! Get under the desk!\nTeacher: Where's Ben?\nAmy: He's under the desk.\nTeacher: Where's Lily?\nAmy: She's under the desk, too.\nTeacher: Good job, everyone!",
+   "items": [
+    {
+     "type": "mc",
+     "q": "地震時老師叫大家躲在哪裡？",
+     "options": [
+      "書桌下面",
+      "書桌上面",
+      "椅子上面",
+      "盒子裡面"
+     ],
+     "answer": 0,
+     "why": "Get under the desk! 躲到書桌下面。"
+    },
+    {
+     "type": "mc",
+     "q": "Ben 在哪裡？",
+     "options": [
+      "在書桌下面",
+      "在椅子上面",
+      "在盒子裡面",
+      "在書桌上面"
+     ],
+     "answer": 0,
+     "why": "He's under the desk."
+    },
+    {
+     "type": "tf",
+     "q": "Lily 也躲在書桌下面。",
+     "answer": true,
+     "why": "She's under the desk, too. too 是「也」。"
+    },
+    {
+     "type": "mc",
+     "q": "最後老師說什麼？",
+     "options": [
+      "大家做得好",
+      "再試一次",
+      "對不起",
+      "過來這裡"
+     ],
+     "answer": 0,
+     "why": "Good job, everyone!"
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "cat": "聽短文",
+   "passage": "Kate: Where's my marker?\nDad: Is it in your bag?\nKate: No, it's not.\nDad: Look! It's under the desk.\nKate: Oh, yes! And my pencil is on the chair. Thank you, Dad!",
+   "listen": "Kate: Where's my marker?\nDad: Is it in your bag?\nKate: No, it's not.\nDad: Look! It's under the desk.\nKate: Oh, yes! And my pencil is on the chair. Thank you, Dad!",
+   "items": [
+    {
+     "type": "mc",
+     "q": "Kate 在找什麼？",
+     "options": [
+      "麥克筆",
+      "鉛筆",
+      "橡皮擦",
+      "書"
+     ],
+     "answer": 0,
+     "why": "Where's my marker?"
+    },
+    {
+     "type": "mc",
+     "q": "麥克筆最後在哪裡找到？",
+     "options": [
+      "在書桌下面",
+      "在書包裡面",
+      "在椅子上面",
+      "在盒子裡面"
+     ],
+     "answer": 0,
+     "why": "It's under the desk."
+    },
+    {
+     "type": "mc",
+     "q": "鉛筆在哪裡？",
+     "options": [
+      "在椅子上面",
+      "在椅子下面",
+      "在書桌上面",
+      "在書包裡面"
+     ],
+     "answer": 0,
+     "why": "my pencil is on the chair."
+    },
+    {
+     "type": "tf",
+     "q": "麥克筆在書包裡面。",
+     "answer": false,
+     "why": "Dad 問 Is it in your bag?，Kate 說 No, it's not."
+    }
+   ]
+  }
+ ]
+}

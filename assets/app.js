@@ -23,12 +23,12 @@ let confirmClear = false;
 const baseName = f => f.split('/').pop().replace(/\.json$/, '');
 function loadUnit(meta) {
   if (!unitCache.has(meta.file)) {
-    unitCache.set(meta.file, KR.loadUnitFile(meta.file).then(u => {
+    unitCache.set(meta.file, Promise.all([KR.loadUnitFile(meta.file), meta.audio ? KR.loadAudioPack(meta.file) : null]).then(([u]) => {
       u.meta = meta;
       // 抽題單位：一般題目一題一個；題組整組一起抽
       u.draws = (u.questions || []).map((q, i) => {
         const key = `${meta.file}#${i}`;
-        if (q.type === 'group') return (q.items || []).map((s, j) => ({ ...s, key: `${key}.${j}`, cat: catOf(q), passage: q.passage, groupKey: key, unit: u }));
+        if (q.type === 'group') return (q.items || []).map((s, j) => ({ ...s, key: `${key}.${j}`, cat: catOf(q), passage: q.passage, groupKey: key, unit: u, ...(q.listen ? { listen: q.listen } : {}) }));
         return [{ ...q, key, cat: catOf(q), unit: u }];
       });
       return u;
@@ -110,11 +110,23 @@ function blockBody(b) {
   switch (b.kind) {
     case 'text': return `<div class="summary"><p>${esc(b.body ?? b.text ?? '')}</p></div>`;
     case 'points': return `<ul class="focus-list">${(b.items || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul>`;
-    case 'words': return `<div class="phrase-grid">${(b.items || []).map(w => `<div class="vocab-card phrase-card"><div class="char-line word-line"><h3>${esc(w.word)}</h3>${w.zhuyin ? `<span class="zhuyin zy-split">${zySplit(w.zhuyin)}</span>` : ''}</div>${w.meaning ? `<p class="phrase-meaning">${esc(w.meaning)}</p>` : ''}${w.example ? `<p class="example"><span>例句</span>${esc(w.example)}</p>` : ''}</div>`).join('')}</div>`;
+    case 'words': return `<div class="phrase-grid">${(b.items || []).map(w => {
+      // 英語單字：寫了 say 就加上朗讀按鈕（say 是字串時念那段字，寫 true 就念 word）；例句也可以點來聽
+      const sayWord = w.say ? (typeof w.say === 'string' ? w.say : w.word) : '';
+      return `<div class="vocab-card phrase-card"><div class="char-line word-line"><h3 ${sayWord ? 'lang="en" class="en-word"' : ''}>${esc(w.word)}</h3>${w.zhuyin ? `<span class="zhuyin zy-split">${zySplit(w.zhuyin)}</span>` : ''}${sayWord ? sayButton(sayWord, '聽 ' + w.word) : ''}</div>${w.meaning ? `<p class="phrase-meaning">${esc(w.meaning)}</p>` : ''}${w.example ? `<p class="example"><span>例句</span>${sayWord ? `<span lang="en">${esc(w.example)}</span>${sayButton(w.example, '聽例句')}` : esc(w.example)}</p>` : ''}</div>`;
+    }).join('')}</div>`;
     case 'qa': return (b.items || []).map((x, i) => `<div class="quiz"><p class="quiz-question"><span>${i + 1}.</span>${esc(x.q)}</p>${x.hint ? `<p class="choice-label">${esc(x.hint)}</p>` : ''}<details><summary>看答案</summary><div class="answer"><p>${esc(x.a)}</p>${x.why ? `<p class="explanation">${esc(x.why)}</p>` : ''}</div></details></div>`).join('');
     case 'table': return tableBody(b);
     default: return `<p>${esc(b.body ?? '')}</p>`;
   }
+}
+// 英語朗讀按鈕（點了用瀏覽器內建語音念出來）
+const sayButton = (text, label = '聽') => `<button class="say-button" data-say="${esc(text)}" aria-label="${esc(label)}" title="${esc(label)}">🔊</button>`;
+// 聽力題：題目寫了 listen，就顯示播放按鈕；作答後才看到原文
+function listenMarkup(q) {
+  if (!q.listen) return '';
+  const ok = KR.canSay();
+  return `<div class="listen-bar"><button class="listen-play" data-say="${esc(q.listen)}" ${ok ? '' : 'disabled'}><span aria-hidden="true">🔊</span>播放</button><button class="listen-slow" data-say="${esc(q.listen)}" data-slow="1" ${ok ? '' : 'disabled'}><span aria-hidden="true">🐢</span>慢慢念</button>${run.submitted && !q.passage ? `<p class="listen-text" lang="en">聽到的是：<strong>${esc(q.listen)}</strong></p>` : ''}${ok ? '' : '<p class="listen-text">這個瀏覽器不能朗讀英文，請換 Chrome、Safari 或 Edge。</p>'}</div>`;
 }
 // 例詞與解釋：意思欄若寫成「詞：解釋。詞：解釋。」就每個例詞配一行解釋；否則例詞標籤＋整段意思
 function exampleRows(words, meaning) {
@@ -207,6 +219,7 @@ async function startRound(kind = 'normal') {
   }
   const questions = draws.flat().map(q => ({ ...q, order: q.options ? shuffle(q.options.map((_, i) => i)) : null }));
   run = { kind, unit: state.unit, scope: state.scope, questions, pos: 0, selected: null, submitted: false, score: 0, responses: [], fixFound: false, fixMiss: null };
+  autoListen();
   renderPractice();
 }
 async function wrongCount() {
@@ -246,7 +259,9 @@ function questionMarkup() {
   const head = `<div class="math-progress"><span>${run.kind === 'wrong' ? '錯題重練' : run.kind === 'exam' ? '模擬考' : esc(practice.filter === 'mix' ? '綜合' : practice.filter)} · 第 ${run.pos + 1} / ${n} 題</span><span>已答對 ${run.score} 題</span></div>
     <div class="progress-track" role="progressbar" aria-label="練習進度" aria-valuemin="0" aria-valuemax="${n}" aria-valuenow="${done}"><span style="width:${done / n * 100}%"></span></div>`;
   const tags = `<p class="math-tags"><span>${esc(q.unit.title)}</span><span>${esc(q.cat)}</span>${q.type === 'fix' ? '<span>點錯字 → 選正字</span>' : ''}</p>`;
-  const ctx = q.passage ? `<div class="exam-context"><strong>${esc(q.cat)}</strong><p>${esc(q.passage)}</p></div>` : q.context ? `<div class="exam-context"><strong>題目資料</strong><p>${esc(q.context)}</p></div>` : '';
+  // 聽短文：作答前不顯示文章，只能用聽的；答完才看到原文
+  const ctx = q.passage && q.listen && !run.submitted ? `<div class="exam-context"><strong>${esc(q.cat)}</strong><p>先按「播放」聽一段英文，再回答問題。聽不清楚可以再聽一次，或按「慢慢念」。</p></div>`
+    : q.passage ? `<div class="exam-context"><strong>${esc(q.listen ? '聽到的內容' : q.cat)}</strong><p ${q.listen ? 'lang="en"' : ''}>${esc(q.passage)}</p></div>` : q.context ? `<div class="exam-context"><strong>題目資料</strong><p>${esc(q.context)}</p></div>` : '';
   let main = '';
   if (q.type === 'fix') main = fixMarkup(q);
   else {
@@ -255,10 +270,10 @@ function questionMarkup() {
     const maxLen = Math.max(...opts.map(o => [...String(o[2])].length));
     const short = q.type !== 'tf' && maxLen <= 4, medium = q.type !== 'tf' && !short && maxLen <= 10;
     const oneChar = short && opts.every(o => [...String(o[2])].length === 1);
-    main = `<h3 id="qprompt" tabindex="-1">${esc(q.q)}</h3>
+    main = `${listenMarkup(q)}<h3 id="qprompt" tabindex="-1">${esc(q.q)}</h3>
       <div class="math-options ${q.type === 'tf' ? 'truefalse-options' : ''} ${short ? 'grid-options' + (oneChar ? '' : ' grid-words') : medium ? 'two-col-options' : ''}" role="group" aria-label="選擇答案">${opts.map(([v, letter, text]) => {
         const isAns = v === q.answer, isSel = run.selected === v;
-        return `<button class="math-option ${isSel ? 'selected' : ''} ${run.submitted && isAns ? 'correct-option' : ''} ${run.submitted && isSel && !isAns ? 'wrong-option' : ''}" data-option="${String(v)}" aria-pressed="${isSel}" ${run.submitted ? 'disabled' : ''}><span class="option-letter">${letter}</span><span class="${short ? (oneChar ? 'fix-char' : 'short-text') : ''}">${esc(text)}</span>${run.submitted && isAns ? '<span class="answer-marker">正解</span>' : ''}</button>`;
+        return `<button ${q.speakOptions ? 'lang="en"' : ''} class="math-option ${isSel ? 'selected' : ''} ${run.submitted && isAns ? 'correct-option' : ''} ${run.submitted && isSel && !isAns ? 'wrong-option' : ''}" data-option="${String(v)}" aria-pressed="${isSel}" ${run.submitted ? 'disabled' : ''}><span class="option-letter">${letter}</span><span class="${short ? (oneChar ? 'fix-char' : 'short-text') : ''}">${esc(text)}</span>${run.submitted && isAns ? '<span class="answer-marker">正解</span>' : ''}</button>`;
       }).join('')}</div>
       ${run.submitted ? '' : `<button class="primary-button math-submit" data-act="submit" ${run.selected === null ? 'disabled' : ''}>確認答案</button>`}`;
   }
@@ -308,7 +323,7 @@ function finishMarkup(wc) {
     <div class="exam-breakdown">${Object.entries(by).map(([c, [a, b]]) => `<span>${esc(c)} ${a} / ${b}</span>`).join('')}</div>
     <p>看懂理由，比只記選項更重要。可以再練一回，或回到單元重點。</p>
     <div class="math-actions"><button class="primary-button" data-round="${run.kind === 'exam' ? 'exam' : 'normal'}">再練一回</button><button class="secondary-button" data-round="wrong" ${wc ? '' : 'disabled'}>錯題重練（${wc} 題）</button><button class="secondary-button" data-mode="review">回重點複習</button></div></section>
-    ${wrongs.length ? `<div class="study-section"><h2><span class="section-number">訂正</span>這回答錯的題目</h2>${wrongs.map(r => `<div class="quiz"><p class="quiz-question">${esc(r.q.q || r.q.sentence)}</p><div class="answer"><p>你的答案：${esc(r.yours)}　正確答案：<strong>${esc(r.right)}</strong></p>${r.q.why ? `<p class="explanation">${esc(r.q.why)}</p>` : ''}</div></div>`).join('')}</div>` : ''}`;
+    ${wrongs.length ? `<div class="study-section"><h2><span class="section-number">訂正</span>這回答錯的題目</h2>${wrongs.map(r => `<div class="quiz"><p class="quiz-question">${esc(r.q.q || r.q.sentence)}</p>${r.q.listen ? `<p class="listen-text" lang="en">${sayButton(r.q.listen)} ${esc(r.q.listen)}</p>` : ''}<div class="answer"><p>你的答案：${esc(r.yours)}　正確答案：<strong>${esc(r.right)}</strong></p>${r.q.why ? `<p class="explanation">${esc(r.q.why)}</p>` : ''}</div></div>`).join('')}</div>` : ''}`;
 }
 function record(q, ok, yours, right) {
   run.responses.push({ q, ok, cat: q.cat, yours, right });
@@ -341,9 +356,15 @@ function pickFix(oi) {
   record(q, v === q.correct, `「${q.wrong}」改成「${v}」`, `「${q.wrong}」改成「${q.correct}」`);
   renderPractice().then(() => $('#feedback')?.focus());
 }
+// 換到聽力題時自動播一次（手機要先點過畫面才會出聲，所以只在按「下一題」後自動播）
+const autoListen = () => {
+  const q = run?.questions[run.pos], prev = run?.questions[run.pos - 1];
+  if (q?.listen && !run.done && !run.submitted && !(q.groupKey && prev?.groupKey === q.groupKey)) KR.say(q.listen);
+};
 function nextQ() {
   if (run.pos + 1 >= run.questions.length) run.done = true;
   else { run.pos++; run.selected = null; run.submitted = false; run.fixFound = false; run.fixMiss = null; }
+  autoListen();
   renderPractice().then(() => ($('#qprompt') || $('#reader')).focus({ preventScroll: false }));
   $('#reader').scrollIntoView({ block: 'start' });
 }
@@ -357,6 +378,7 @@ function render() {
 document.addEventListener('click', e => {
   const b = e.target.closest('button,a[data-jump]'); if (!b) return;
   const d = b.dataset;
+  if (d.say !== undefined) { KR.say(d.say, !!d.slow); return; }
   if (d.jump) { e.preventDefault(); document.getElementById(d.jump)?.scrollIntoView({ behavior: 'smooth' }); return; }
   if (d.grade) { const g = INDEX.grades.find(x => x.name === d.grade); const s = g.subjects.find(x => x.name === state.subject) || g.subjects[0]; return go(null, state.mode, g.name, s.name); }
   if (d.subject) return go(null, state.mode, state.grade, d.subject);
@@ -373,7 +395,7 @@ document.addEventListener('click', e => {
   if (d.filter) { practice.filter = d.filter; return startRound('normal'); }
   if (d.size !== undefined) { practice.size = Number(d.size); store.set('kr-round', practice.size); return startRound(run.kind === 'exam' ? 'normal' : run.kind); }
   if (d.round) return startRound(d.round);
-  if (d.option !== undefined && !run.submitted) { const q = run.questions[run.pos]; run.selected = q.type === 'tf' ? d.option === 'true' : Number(d.option); return renderPractice(); }
+  if (d.option !== undefined && !run.submitted) { const q = run.questions[run.pos]; run.selected = q.type === 'tf' ? d.option === 'true' : Number(d.option); if (q.speakOptions) KR.say(q.options[run.selected]); return renderPractice(); }
   if (d.glyph !== undefined) return pickGlyph(Number(d.glyph));
   if (d.fixopt !== undefined) return pickFix(Number(d.fixopt));
   if (d.act === 'submit') return submit();

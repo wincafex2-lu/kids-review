@@ -1,0 +1,921 @@
+{
+ "title": "Unit 4 顏色（What color is it?）",
+ "source": "康軒 Wonder World 第1冊（三上）",
+ "subtitle": "顏色單字、問顏色、字母 Uu～Zz",
+ "term": "期末",
+ "note": "按 🔊 聽發音，🐢 是慢速。聽力題會自動念一次，可以重複聽。",
+ "review": [
+  {
+   "kind": "words",
+   "heading": "單字：顏色",
+   "items": [
+    {
+     "word": "blue",
+     "meaning": "🔵 藍色",
+     "say": true,
+     "example": "It's blue."
+    },
+    {
+     "word": "green",
+     "meaning": "🟢 綠色",
+     "say": true,
+     "example": "It's green."
+    },
+    {
+     "word": "pink",
+     "meaning": "🌸 粉紅色",
+     "say": true,
+     "example": "It's pink."
+    },
+    {
+     "word": "purple",
+     "meaning": "🟣 紫色",
+     "say": true,
+     "example": "It's purple."
+    },
+    {
+     "word": "red",
+     "meaning": "🔴 紅色",
+     "say": true,
+     "example": "It's red."
+    },
+    {
+     "word": "yellow",
+     "meaning": "🟡 黃色",
+     "say": true,
+     "example": "It's yellow."
+    }
+   ]
+  },
+  {
+   "kind": "words",
+   "heading": "句型",
+   "items": [
+    {
+     "word": "What color is it?",
+     "meaning": "它是什麼顏色？",
+     "say": true,
+     "example": "It's blue."
+    }
+   ]
+  },
+  {
+   "kind": "words",
+   "heading": "生活用語",
+   "items": [
+    {
+     "word": "Try again.",
+     "meaning": "再試一次。",
+     "say": true
+    },
+    {
+     "word": "Good job!",
+     "meaning": "做得好！",
+     "say": true
+    }
+   ]
+  },
+  {
+   "kind": "words",
+   "heading": "字母 Uu～Zz",
+   "items": [
+    {
+     "word": "Uu",
+     "meaning": "例如 umbrella、up",
+     "say": "U / umbrella / up"
+    },
+    {
+     "word": "Vv",
+     "meaning": "例如 van、vest",
+     "say": "V / van / vest"
+    },
+    {
+     "word": "Ww",
+     "meaning": "例如 water、window",
+     "say": "W / water / window"
+    },
+    {
+     "word": "Xx",
+     "meaning": "例如 box、six",
+     "say": "X / box / six"
+    },
+    {
+     "word": "Yy",
+     "meaning": "例如 yellow、yo-yo",
+     "say": "Y / yellow / yo-yo"
+    },
+    {
+     "word": "Zz",
+     "meaning": "例如 zoo、zebra",
+     "say": "Z / zoo / zebra"
+    }
+   ]
+  },
+  {
+   "kind": "points",
+   "heading": "聽力小提醒",
+   "items": [
+    "問顏色用 What color is it?，回答 It's ＋顏色，例如 It's red.",
+    "顏色前面不用加 a；東西前面要加 a，例如 a kite。",
+    "寫英文時，單字和單字中間要空一個字母的寬度。"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "type": "mc",
+   "cat": "聽單字",
+   "q": "聽一聽，選出聽到的東西。",
+   "options": [
+    "🔵 藍色",
+    "🟡 黃色",
+    "🔴 紅色",
+    "🟣 紫色"
+   ],
+   "answer": 0,
+   "why": "聽到的是「blue」，意思是藍色。",
+   "listen": "blue"
+  },
+  {
+   "type": "mc",
+   "cat": "聽單字",
+   "q": "聽一聽，選出聽到的東西。",
+   "options": [
+    "🟢 綠色",
+    "🌸 粉紅色",
+    "🟣 紫色",
+    "🔴 紅色"
+   ],
+   "answer": 0,
+   "why": "聽到的是「green」，意思是綠色。",
+   "listen": "green"
+  },
+  {
+   "type": "mc",
+   "cat": "聽單字",
+   "q": "聽一聽，選出聽到的東西。",
+   "options": [
+    "🌸 粉紅色",
+    "🟡 黃色",
+    "🟣 紫色",
+    "🟢 綠色"
+   ],
+   "answer": 0,
+   "why": "聽到的是「pink」，意思是粉紅色。",
+   "listen": "pink"
+  },
+  {
+   "type": "mc",
+   "cat": "聽單字",
+   "q": "聽一聽，選出聽到的東西。",
+   "options": [
+    "🟣 紫色",
+    "🟡 黃色",
+    "🔵 藍色",
+    "🔴 紅色"
+   ],
+   "answer": 0,
+   "why": "聽到的是「purple」，意思是紫色。",
+   "listen": "purple"
+  },
+  {
+   "type": "mc",
+   "cat": "聽單字",
+   "q": "聽一聽，選出聽到的東西。",
+   "options": [
+    "🔴 紅色",
+    "🔵 藍色",
+    "🟢 綠色",
+    "🟡 黃色"
+   ],
+   "answer": 0,
+   "why": "聽到的是「red」，意思是紅色。",
+   "listen": "red"
+  },
+  {
+   "type": "mc",
+   "cat": "聽單字",
+   "q": "聽一聽，選出聽到的東西。",
+   "options": [
+    "🟡 黃色",
+    "🔴 紅色",
+    "🟢 綠色",
+    "🟣 紫色"
+   ],
+   "answer": 0,
+   "why": "聽到的是「yellow」，意思是黃色。",
+   "listen": "yellow"
+  },
+  {
+   "type": "mc",
+   "cat": "聽音選字",
+   "q": "聽一聽，選出聽到的英文。",
+   "options": [
+    "blue",
+    "yellow",
+    "green",
+    "red"
+   ],
+   "answer": 0,
+   "why": "念的是「blue」（藍色）。",
+   "listen": "blue"
+  },
+  {
+   "type": "mc",
+   "cat": "聽音選字",
+   "q": "聽一聽，選出聽到的英文。",
+   "options": [
+    "green",
+    "blue",
+    "red",
+    "pink"
+   ],
+   "answer": 0,
+   "why": "念的是「green」（綠色）。",
+   "listen": "green"
+  },
+  {
+   "type": "mc",
+   "cat": "聽音選字",
+   "q": "聽一聽，選出聽到的英文。",
+   "options": [
+    "pink",
+    "green",
+    "yellow",
+    "blue"
+   ],
+   "answer": 0,
+   "why": "念的是「pink」（粉紅色）。",
+   "listen": "pink"
+  },
+  {
+   "type": "mc",
+   "cat": "聽音選字",
+   "q": "聽一聽，選出聽到的英文。",
+   "options": [
+    "purple",
+    "red",
+    "blue",
+    "pink"
+   ],
+   "answer": 0,
+   "why": "念的是「purple」（紫色）。",
+   "listen": "purple"
+  },
+  {
+   "type": "mc",
+   "cat": "聽音選字",
+   "q": "聽一聽，選出聽到的英文。",
+   "options": [
+    "red",
+    "purple",
+    "blue",
+    "pink"
+   ],
+   "answer": 0,
+   "why": "念的是「red」（紅色）。",
+   "listen": "red"
+  },
+  {
+   "type": "mc",
+   "cat": "聽音選字",
+   "q": "聽一聽，選出聽到的英文。",
+   "options": [
+    "yellow",
+    "red",
+    "green",
+    "blue"
+   ],
+   "answer": 0,
+   "why": "念的是「yellow」（黃色）。",
+   "listen": "yellow"
+  },
+  {
+   "type": "mc",
+   "cat": "聽句子",
+   "q": "聽一聽，它是什麼顏色？",
+   "options": [
+    "🔵 藍色",
+    "🟣 紫色",
+    "🌸 粉紅色",
+    "🟡 黃色"
+   ],
+   "answer": 0,
+   "why": "\"It's blue.\" 是「它是藍色」。",
+   "listen": "What color is it? It's blue."
+  },
+  {
+   "type": "mc",
+   "cat": "聽句子",
+   "q": "聽一聽，它是什麼顏色？",
+   "options": [
+    "🟢 綠色",
+    "🟡 黃色",
+    "🔵 藍色",
+    "🔴 紅色"
+   ],
+   "answer": 0,
+   "why": "\"It's green.\" 是「它是綠色」。",
+   "listen": "What color is it? It's green."
+  },
+  {
+   "type": "mc",
+   "cat": "聽句子",
+   "q": "聽一聽，它是什麼顏色？",
+   "options": [
+    "🌸 粉紅色",
+    "🟡 黃色",
+    "🟣 紫色",
+    "🔵 藍色"
+   ],
+   "answer": 0,
+   "why": "\"It's pink.\" 是「它是粉紅色」。",
+   "listen": "What color is it? It's pink."
+  },
+  {
+   "type": "mc",
+   "cat": "聽句子",
+   "q": "聽一聽，它是什麼顏色？",
+   "options": [
+    "🟣 紫色",
+    "🔴 紅色",
+    "🔵 藍色",
+    "🟡 黃色"
+   ],
+   "answer": 0,
+   "why": "\"It's purple.\" 是「它是紫色」。",
+   "listen": "What color is it? It's purple."
+  },
+  {
+   "type": "mc",
+   "cat": "聽句子",
+   "q": "聽一聽，它是什麼顏色？",
+   "options": [
+    "🔴 紅色",
+    "🔵 藍色",
+    "🟢 綠色",
+    "🟣 紫色"
+   ],
+   "answer": 0,
+   "why": "\"It's red.\" 是「它是紅色」。",
+   "listen": "What color is it? It's red."
+  },
+  {
+   "type": "mc",
+   "cat": "聽句子",
+   "q": "聽一聽，它是什麼顏色？",
+   "options": [
+    "🟡 黃色",
+    "🌸 粉紅色",
+    "🟢 綠色",
+    "🟣 紫色"
+   ],
+   "answer": 0,
+   "why": "\"It's yellow.\" 是「它是黃色」。",
+   "listen": "What color is it? It's yellow."
+  },
+  {
+   "type": "tf",
+   "cat": "聽力是非",
+   "q": "看圖，聽到的顏色和圖一樣嗎？",
+   "answer": true,
+   "why": "聽到 blue，就是藍色。",
+   "listen": "It's blue.",
+   "context": "圖：🔵"
+  },
+  {
+   "type": "tf",
+   "cat": "聽力是非",
+   "q": "看圖，聽到的顏色和圖一樣嗎？",
+   "answer": false,
+   "why": "聽到的是 purple（紫色），圖是藍色。",
+   "listen": "It's purple.",
+   "context": "圖：🔵"
+  },
+  {
+   "type": "tf",
+   "cat": "聽力是非",
+   "q": "看圖，聽到的顏色和圖一樣嗎？",
+   "answer": true,
+   "why": "聽到 green，就是綠色。",
+   "listen": "It's green.",
+   "context": "圖：🟢"
+  },
+  {
+   "type": "tf",
+   "cat": "聽力是非",
+   "q": "看圖，聽到的顏色和圖一樣嗎？",
+   "answer": false,
+   "why": "聽到的是 red（紅色），圖是綠色。",
+   "listen": "It's red.",
+   "context": "圖：🟢"
+  },
+  {
+   "type": "tf",
+   "cat": "聽力是非",
+   "q": "看圖，聽到的顏色和圖一樣嗎？",
+   "answer": true,
+   "why": "聽到 pink，就是粉紅色。",
+   "listen": "It's pink.",
+   "context": "圖：🌸"
+  },
+  {
+   "type": "tf",
+   "cat": "聽力是非",
+   "q": "看圖，聽到的顏色和圖一樣嗎？",
+   "answer": false,
+   "why": "聽到的是 yellow（黃色），圖是粉紅色。",
+   "listen": "It's yellow.",
+   "context": "圖：🌸"
+  },
+  {
+   "type": "tf",
+   "cat": "聽力是非",
+   "q": "看圖，聽到的顏色和圖一樣嗎？",
+   "answer": true,
+   "why": "聽到 purple，就是紫色。",
+   "listen": "It's purple.",
+   "context": "圖：🟣"
+  },
+  {
+   "type": "tf",
+   "cat": "聽力是非",
+   "q": "看圖，聽到的顏色和圖一樣嗎？",
+   "answer": false,
+   "why": "聽到的是 blue（藍色），圖是紫色。",
+   "listen": "It's blue.",
+   "context": "圖：🟣"
+  },
+  {
+   "type": "tf",
+   "cat": "聽力是非",
+   "q": "看圖，聽到的顏色和圖一樣嗎？",
+   "answer": true,
+   "why": "聽到 red，就是紅色。",
+   "listen": "It's red.",
+   "context": "圖：🔴"
+  },
+  {
+   "type": "tf",
+   "cat": "聽力是非",
+   "q": "看圖，聽到的顏色和圖一樣嗎？",
+   "answer": false,
+   "why": "聽到的是 green（綠色），圖是紅色。",
+   "listen": "It's green.",
+   "context": "圖：🔴"
+  },
+  {
+   "type": "tf",
+   "cat": "聽力是非",
+   "q": "看圖，聽到的顏色和圖一樣嗎？",
+   "answer": true,
+   "why": "聽到 yellow，就是黃色。",
+   "listen": "It's yellow.",
+   "context": "圖：🟡"
+  },
+  {
+   "type": "tf",
+   "cat": "聽力是非",
+   "q": "看圖，聽到的顏色和圖一樣嗎？",
+   "answer": false,
+   "why": "聽到的是 pink（粉紅色），圖是黃色。",
+   "listen": "It's pink.",
+   "context": "圖：🟡"
+  },
+  {
+   "type": "mc",
+   "cat": "聽問句選回答",
+   "q": "聽一聽，選出最適合的回答。",
+   "options": [
+    "It's yellow.",
+    "It's a kite.",
+    "I'm nine.",
+    "Yes, I am."
+   ],
+   "answer": 0,
+   "why": "問「它是什麼顏色？」，要回答顏色。",
+   "listen": "What color is it?",
+   "speakOptions": true
+  },
+  {
+   "type": "mc",
+   "cat": "聽問句選回答",
+   "q": "聽一聽，選出最適合的回答。",
+   "options": [
+    "It's a car.",
+    "It's green.",
+    "Try again.",
+    "I'm sorry."
+   ],
+   "answer": 0,
+   "why": "問「這是什麼？」，要回答東西的名字。（Unit 3 複習）",
+   "listen": "What's this?",
+   "speakOptions": true
+  },
+  {
+   "type": "mc",
+   "cat": "聽問句選回答",
+   "q": "聽一聽，選出最適合的回答。",
+   "options": [
+    "It's purple.",
+    "It's a doll.",
+    "Good job!",
+    "No, I'm not."
+   ],
+   "answer": 0,
+   "why": "問顏色，要回答 It's ＋顏色。",
+   "listen": "What color is it?",
+   "speakOptions": true
+  },
+  {
+   "type": "mc",
+   "cat": "聽句子",
+   "q": "聽一聽這段對話，玩具是什麼顏色？",
+   "options": [
+    "🌸 粉紅色",
+    "🔴 紅色",
+    "🟣 紫色",
+    "🔵 藍色"
+   ],
+   "answer": 0,
+   "why": "先問 What's this?（是洋娃娃），再問 What color is it?，回答 It's pink.",
+   "listen": "What's this? It's a doll. What color is it? It's pink."
+  },
+  {
+   "type": "mc",
+   "cat": "聽句子",
+   "q": "聽一聽這段對話，他拿的是什麼？",
+   "options": [
+    "🪁 風箏",
+    "⚽ 球",
+    "🤖 機器人",
+    "🚗 玩具車"
+   ],
+   "answer": 0,
+   "why": "It's a kite. 是風箏，顏色是綠色。",
+   "listen": "What's this? It's a kite. What color is it? It's green."
+  },
+  {
+   "type": "mc",
+   "cat": "生活用語",
+   "q": "聽一聽，這句話是什麼意思？",
+   "options": [
+    "再試一次。",
+    "做得好！",
+    "對不起。",
+    "過來這裡。"
+   ],
+   "answer": 0,
+   "why": "Try again. 是「再試一次」。",
+   "listen": "Try again."
+  },
+  {
+   "type": "mc",
+   "cat": "生活用語",
+   "q": "聽一聽，這句話是什麼意思？",
+   "options": [
+    "做得好！",
+    "再試一次。",
+    "謝謝你。",
+    "不客氣。"
+   ],
+   "answer": 0,
+   "why": "Good job! 是稱讚別人「做得好」。",
+   "listen": "Good job!"
+  },
+  {
+   "type": "mc",
+   "cat": "生活用語",
+   "q": "同學答對了，你想稱讚他，要說哪一句？",
+   "options": [
+    "Good job!",
+    "Try again.",
+    "I'm sorry.",
+    "Come here."
+   ],
+   "answer": 0,
+   "why": "Good job! 是「做得好」。",
+   "speakOptions": true
+  },
+  {
+   "type": "mc",
+   "cat": "生活用語",
+   "q": "同學答錯了，你想鼓勵他再做一次，要說哪一句？",
+   "options": [
+    "Try again.",
+    "Good job!",
+    "You're welcome.",
+    "Come here."
+   ],
+   "answer": 0,
+   "why": "Try again. 是「再試一次」。",
+   "speakOptions": true
+  },
+  {
+   "type": "mc",
+   "cat": "字母",
+   "q": "聽一聽，選出聽到的字母。",
+   "options": [
+    "U",
+    "X",
+    "Q",
+    "Z"
+   ],
+   "answer": 0,
+   "why": "念的是字母 U（Uu）。",
+   "listen": "U"
+  },
+  {
+   "type": "mc",
+   "cat": "字母",
+   "q": "聽一聽，選出聽到的字母。",
+   "options": [
+    "V",
+    "W",
+    "X",
+    "Z"
+   ],
+   "answer": 0,
+   "why": "念的是字母 V（Vv）。",
+   "listen": "V"
+  },
+  {
+   "type": "mc",
+   "cat": "字母",
+   "q": "聽一聽，選出聽到的字母。",
+   "options": [
+    "W",
+    "Q",
+    "Y",
+    "X"
+   ],
+   "answer": 0,
+   "why": "念的是字母 W（Ww）。",
+   "listen": "W"
+  },
+  {
+   "type": "mc",
+   "cat": "字母",
+   "q": "聽一聽，選出聽到的字母。",
+   "options": [
+    "X",
+    "E",
+    "U",
+    "I"
+   ],
+   "answer": 0,
+   "why": "念的是字母 X（Xx）。",
+   "listen": "X"
+  },
+  {
+   "type": "mc",
+   "cat": "字母",
+   "q": "聽一聽，選出聽到的字母。",
+   "options": [
+    "Y",
+    "W",
+    "Q",
+    "X"
+   ],
+   "answer": 0,
+   "why": "念的是字母 Y（Yy）。",
+   "listen": "Y"
+  },
+  {
+   "type": "mc",
+   "cat": "字母",
+   "q": "聽一聽，選出聽到的字母。",
+   "options": [
+    "Z",
+    "X",
+    "E",
+    "Q"
+   ],
+   "answer": 0,
+   "why": "念的是字母 Z（Zz）。",
+   "listen": "Z"
+  },
+  {
+   "type": "mc",
+   "cat": "字母",
+   "q": "聽一聽，這個字開頭是哪個字母？",
+   "options": [
+    "Yy",
+    "Zz",
+    "Ww",
+    "Uu"
+   ],
+   "answer": 0,
+   "why": "yellow 開頭的字母是 Yy。",
+   "listen": "yellow"
+  },
+  {
+   "type": "mc",
+   "cat": "字母",
+   "q": "聽一聽，這個字開頭是哪個字母？",
+   "options": [
+    "Ww",
+    "Zz",
+    "Vv",
+    "Yy"
+   ],
+   "answer": 0,
+   "why": "window 開頭的字母是 Ww。",
+   "listen": "window"
+  },
+  {
+   "type": "mc",
+   "cat": "字母",
+   "q": "聽一聽，這個字開頭是哪個字母？",
+   "options": [
+    "Zz",
+    "Vv",
+    "Yy",
+    "Ww"
+   ],
+   "answer": 0,
+   "why": "zoo 開頭的字母是 Zz。",
+   "listen": "zoo"
+  },
+  {
+   "type": "mc",
+   "cat": "字母",
+   "q": "聽一聽，這個字開頭是哪個字母？",
+   "options": [
+    "Vv",
+    "Uu",
+    "Ww",
+    "Yy"
+   ],
+   "answer": 0,
+   "why": "van 開頭的字母是 Vv。",
+   "listen": "van"
+  },
+  {
+   "type": "mc",
+   "cat": "字母",
+   "q": "聽一聽，這個字開頭是哪個字母？",
+   "options": [
+    "Uu",
+    "Yy",
+    "Vv",
+    "Ww"
+   ],
+   "answer": 0,
+   "why": "umbrella 開頭的字母是 Uu。",
+   "listen": "umbrella"
+  },
+  {
+   "type": "mc",
+   "cat": "字母",
+   "q": "聽一聽，這個字最後一個字母是哪一個？",
+   "options": [
+    "Xx",
+    "Ss",
+    "Zz",
+    "Kk"
+   ],
+   "answer": 0,
+   "why": "box 是 b-o-x，最後是 Xx。Xx 常常出現在字的最後面，像 six、fox。",
+   "listen": "box"
+  },
+  {
+   "type": "group",
+   "cat": "聽短文",
+   "passage": "Look at my toys.\nThis is my kite. It's red.\nThis is my yo-yo. It's yellow.\nAnd this is my doll. It's pink.\nI'm happy!",
+   "listen": "Look at my toys.\nThis is my kite. It's red.\nThis is my yo-yo. It's yellow.\nAnd this is my doll. It's pink.\nI'm happy!",
+   "items": [
+    {
+     "type": "mc",
+     "q": "風箏是什麼顏色？",
+     "options": [
+      "🔴 紅色",
+      "🟡 黃色",
+      "🌸 粉紅色",
+      "🔵 藍色"
+     ],
+     "answer": 0,
+     "why": "This is my kite. It's red."
+    },
+    {
+     "type": "mc",
+     "q": "黃色的是哪一個玩具？",
+     "options": [
+      "🪀 溜溜球",
+      "🪁 風箏",
+      "🪆 洋娃娃",
+      "🤖 機器人"
+     ],
+     "answer": 0,
+     "why": "This is my yo-yo. It's yellow."
+    },
+    {
+     "type": "mc",
+     "q": "洋娃娃是什麼顏色？",
+     "options": [
+      "🌸 粉紅色",
+      "🟣 紫色",
+      "🔴 紅色",
+      "🟢 綠色"
+     ],
+     "answer": 0,
+     "why": "It's pink."
+    },
+    {
+     "type": "tf",
+     "q": "說話的人很難過。",
+     "answer": false,
+     "why": "I'm happy! 他很開心。"
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "cat": "聽短文",
+   "passage": "Teacher: What color is it, Kevin?\nKevin: It's green.\nTeacher: Try again.\nKevin: It's blue!\nTeacher: Yes! Good job!",
+   "listen": "Teacher: What color is it, Kevin?\nKevin: It's green.\nTeacher: Try again.\nKevin: It's blue!\nTeacher: Yes! Good job!",
+   "items": [
+    {
+     "type": "mc",
+     "q": "Kevin 第一次說什麼顏色？",
+     "options": [
+      "🟢 綠色",
+      "🔵 藍色",
+      "🔴 紅色",
+      "🟡 黃色"
+     ],
+     "answer": 0,
+     "why": "Kevin 先說 It's green.，答錯了。"
+    },
+    {
+     "type": "mc",
+     "q": "老師聽到第一次的答案後說什麼？",
+     "options": [
+      "再試一次",
+      "做得好",
+      "對不起",
+      "過來這裡"
+     ],
+     "answer": 0,
+     "why": "Try again. 是「再試一次」。"
+    },
+    {
+     "type": "mc",
+     "q": "正確的顏色是什麼？",
+     "options": [
+      "🔵 藍色",
+      "🟢 綠色",
+      "🟣 紫色",
+      "🌸 粉紅色"
+     ],
+     "answer": 0,
+     "why": "第二次說 It's blue!，老師說 Yes! Good job!"
+    },
+    {
+     "type": "tf",
+     "q": "最後老師稱讚了 Kevin。",
+     "answer": true,
+     "why": "Good job! 是「做得好」。"
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "cat": "聽短文",
+   "passage": "Mia: What's this, Dad?\nDad: It's a robot.\nMia: What color is it?\nDad: It's purple.\nMia: Purple? Cool!",
+   "listen": "Mia: What's this, Dad?\nDad: It's a robot.\nMia: What color is it?\nDad: It's purple.\nMia: Purple? Cool!",
+   "items": [
+    {
+     "type": "mc",
+     "q": "爸爸拿的是什麼？",
+     "options": [
+      "🤖 機器人",
+      "🚗 玩具車",
+      "⚽ 球",
+      "🪁 風箏"
+     ],
+     "answer": 0,
+     "why": "It's a robot."
+    },
+    {
+     "type": "mc",
+     "q": "它是什麼顏色？",
+     "options": [
+      "🟣 紫色",
+      "🔴 紅色",
+      "🔵 藍色",
+      "🟡 黃色"
+     ],
+     "answer": 0,
+     "why": "It's purple."
+    },
+    {
+     "type": "tf",
+     "q": "問顏色的人是 Mia。",
+     "answer": true,
+     "why": "Mia 問 What color is it?"
+    }
+   ]
+  }
+ ]
+}

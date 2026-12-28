@@ -1,0 +1,407 @@
+{
+ "title": "聖誕節 Merry Christmas!",
+ "source": "康軒 Wonder World 第1冊（三上）文化節慶（單字以老師上課教的為準）",
+ "subtitle": "聖誕節單字與用語",
+ "term": "期末",
+ "note": "按 🔊 聽發音，🐢 是慢速。聽力題會自動念一次，可以重複聽。",
+ "review": [
+  {
+   "kind": "words",
+   "heading": "聖誕節單字",
+   "items": [
+    {
+     "word": "Santa Claus",
+     "meaning": "🎅 聖誕老公公",
+     "say": true
+    },
+    {
+     "word": "a Christmas tree",
+     "meaning": "🎄 聖誕樹",
+     "say": true
+    },
+    {
+     "word": "a gift",
+     "meaning": "🎁 禮物",
+     "say": true
+    },
+    {
+     "word": "a star",
+     "meaning": "⭐ 星星",
+     "say": true
+    },
+    {
+     "word": "a bell",
+     "meaning": "🔔 鈴鐺",
+     "say": true
+    },
+    {
+     "word": "a snowman",
+     "meaning": "⛄ 雪人",
+     "say": true
+    }
+   ]
+  },
+  {
+   "kind": "words",
+   "heading": "節慶用語",
+   "items": [
+    {
+     "word": "Merry Christmas!",
+     "meaning": "聖誕快樂！",
+     "say": true
+    },
+    {
+     "word": "Father Christmas",
+     "meaning": "英國人對聖誕老公公的叫法（美國人叫 Santa Claus）",
+     "say": true
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "type": "mc",
+   "cat": "聽單字",
+   "q": "聽一聽，選出聽到的東西。",
+   "options": [
+    "🎅 聖誕老公公",
+    "🎁 禮物",
+    "🔔 鈴鐺",
+    "🎄 聖誕樹"
+   ],
+   "answer": 0,
+   "why": "聽到的是「Santa Claus」，意思是聖誕老公公。",
+   "listen": "Santa Claus"
+  },
+  {
+   "type": "mc",
+   "cat": "聽單字",
+   "q": "聽一聽，選出聽到的東西。",
+   "options": [
+    "🎄 聖誕樹",
+    "🔔 鈴鐺",
+    "⛄ 雪人",
+    "🎁 禮物"
+   ],
+   "answer": 0,
+   "why": "聽到的是「a Christmas tree」，意思是聖誕樹。",
+   "listen": "a Christmas tree"
+  },
+  {
+   "type": "mc",
+   "cat": "聽單字",
+   "q": "聽一聽，選出聽到的東西。",
+   "options": [
+    "🎁 禮物",
+    "🔔 鈴鐺",
+    "🎄 聖誕樹",
+    "⛄ 雪人"
+   ],
+   "answer": 0,
+   "why": "聽到的是「a gift」，意思是禮物。",
+   "listen": "a gift"
+  },
+  {
+   "type": "mc",
+   "cat": "聽單字",
+   "q": "聽一聽，選出聽到的東西。",
+   "options": [
+    "⭐ 星星",
+    "🎄 聖誕樹",
+    "⛄ 雪人",
+    "🔔 鈴鐺"
+   ],
+   "answer": 0,
+   "why": "聽到的是「a star」，意思是星星。",
+   "listen": "a star"
+  },
+  {
+   "type": "mc",
+   "cat": "聽單字",
+   "q": "聽一聽，選出聽到的東西。",
+   "options": [
+    "🔔 鈴鐺",
+    "🎁 禮物",
+    "⭐ 星星",
+    "🎅 聖誕老公公"
+   ],
+   "answer": 0,
+   "why": "聽到的是「a bell」，意思是鈴鐺。",
+   "listen": "a bell"
+  },
+  {
+   "type": "mc",
+   "cat": "聽單字",
+   "q": "聽一聽，選出聽到的東西。",
+   "options": [
+    "⛄ 雪人",
+    "⭐ 星星",
+    "🔔 鈴鐺",
+    "🎁 禮物"
+   ],
+   "answer": 0,
+   "why": "聽到的是「a snowman」，意思是雪人。",
+   "listen": "a snowman"
+  },
+  {
+   "type": "mc",
+   "cat": "聽音選字",
+   "q": "聽一聽，選出聽到的英文。",
+   "options": [
+    "Santa Claus",
+    "a bell",
+    "a Christmas tree",
+    "a snowman"
+   ],
+   "answer": 0,
+   "why": "念的是「Santa Claus」（聖誕老公公）。",
+   "listen": "Santa Claus"
+  },
+  {
+   "type": "mc",
+   "cat": "聽音選字",
+   "q": "聽一聽，選出聽到的英文。",
+   "options": [
+    "a Christmas tree",
+    "Santa Claus",
+    "a bell",
+    "a gift"
+   ],
+   "answer": 0,
+   "why": "念的是「a Christmas tree」（聖誕樹）。",
+   "listen": "a Christmas tree"
+  },
+  {
+   "type": "mc",
+   "cat": "聽音選字",
+   "q": "聽一聽，選出聽到的英文。",
+   "options": [
+    "a gift",
+    "Santa Claus",
+    "a star",
+    "a snowman"
+   ],
+   "answer": 0,
+   "why": "念的是「a gift」（禮物）。",
+   "listen": "a gift"
+  },
+  {
+   "type": "mc",
+   "cat": "聽音選字",
+   "q": "聽一聽，選出聽到的英文。",
+   "options": [
+    "a star",
+    "a Christmas tree",
+    "a gift",
+    "Santa Claus"
+   ],
+   "answer": 0,
+   "why": "念的是「a star」（星星）。",
+   "listen": "a star"
+  },
+  {
+   "type": "mc",
+   "cat": "聽音選字",
+   "q": "聽一聽，選出聽到的英文。",
+   "options": [
+    "a bell",
+    "a snowman",
+    "a gift",
+    "a star"
+   ],
+   "answer": 0,
+   "why": "念的是「a bell」（鈴鐺）。",
+   "listen": "a bell"
+  },
+  {
+   "type": "mc",
+   "cat": "聽音選字",
+   "q": "聽一聽，選出聽到的英文。",
+   "options": [
+    "a snowman",
+    "a gift",
+    "a bell",
+    "a star"
+   ],
+   "answer": 0,
+   "why": "念的是「a snowman」（雪人）。",
+   "listen": "a snowman"
+  },
+  {
+   "type": "mc",
+   "cat": "生活用語",
+   "q": "聽一聽，這句話是什麼意思？",
+   "options": [
+    "聖誕快樂！",
+    "生日快樂！",
+    "新年快樂！",
+    "謝謝你！"
+   ],
+   "answer": 0,
+   "why": "Merry Christmas! 是「聖誕快樂」。",
+   "listen": "Merry Christmas!"
+  },
+  {
+   "type": "mc",
+   "cat": "聽問句選回答",
+   "q": "朋友對你說這句話，你可以怎麼回答？",
+   "options": [
+    "Merry Christmas!",
+    "I'm sorry.",
+    "It's red.",
+    "Try again."
+   ],
+   "answer": 0,
+   "why": "別人說 Merry Christmas!，也回他一句 Merry Christmas!",
+   "listen": "Merry Christmas!",
+   "speakOptions": true
+  },
+  {
+   "type": "mc",
+   "cat": "聽句子",
+   "q": "聽一聽，英國人說的是誰？",
+   "options": [
+    "🎅 聖誕老公公",
+    "⛄ 雪人",
+    "🎄 聖誕樹",
+    "🎁 禮物"
+   ],
+   "answer": 0,
+   "why": "Father Christmas 是英國人對聖誕老公公的叫法；美國人叫 Santa Claus。",
+   "listen": "Father Christmas"
+  },
+  {
+   "type": "tf",
+   "cat": "聽力是非",
+   "q": "美國人叫聖誕老公公 Santa Claus，英國人常叫他 Father Christmas。",
+   "answer": true,
+   "why": "兩個都是聖誕老公公，只是叫法不同。"
+  },
+  {
+   "type": "tf",
+   "cat": "聽力是非",
+   "q": "看圖，聽到的和圖一樣嗎？",
+   "answer": true,
+   "why": "聽到 a Christmas tree，就是聖誕樹。",
+   "listen": "It's a Christmas tree.",
+   "context": "圖：🎄"
+  },
+  {
+   "type": "tf",
+   "cat": "聽力是非",
+   "q": "看圖，聽到的和圖一樣嗎？",
+   "answer": false,
+   "why": "聽到的是 a bell（鈴鐺），圖是星星。",
+   "listen": "It's a bell.",
+   "context": "圖：⭐"
+  },
+  {
+   "type": "mc",
+   "cat": "聽句子",
+   "q": "聽一聽，聖誕樹上的星星是什麼顏色？",
+   "options": [
+    "🟡 黃色",
+    "🔴 紅色",
+    "🔵 藍色",
+    "🟢 綠色"
+   ],
+   "answer": 0,
+   "why": "What color is it? It's yellow. 星星是黃色的。",
+   "listen": "What's that? It's a star. What color is it? It's yellow."
+  },
+  {
+   "type": "group",
+   "cat": "聽短文",
+   "passage": "Merry Christmas!\nLook at the Christmas tree. It's green.\nWhat's that? It's a star. It's yellow.\nSanta Claus is here!\nThis is a gift for me. It's red.",
+   "listen": "Merry Christmas!\nLook at the Christmas tree. It's green.\nWhat's that? It's a star. It's yellow.\nSanta Claus is here!\nThis is a gift for me. It's red.",
+   "items": [
+    {
+     "type": "mc",
+     "q": "聖誕樹是什麼顏色？",
+     "options": [
+      "🟢 綠色",
+      "🔴 紅色",
+      "🟡 黃色",
+      "🔵 藍色"
+     ],
+     "answer": 0,
+     "why": "Look at the Christmas tree. It's green."
+    },
+    {
+     "type": "mc",
+     "q": "黃色的是什麼？",
+     "options": [
+      "⭐ 星星",
+      "🔔 鈴鐺",
+      "🎁 禮物",
+      "⛄ 雪人"
+     ],
+     "answer": 0,
+     "why": "It's a star. It's yellow."
+    },
+    {
+     "type": "mc",
+     "q": "禮物是什麼顏色？",
+     "options": [
+      "🔴 紅色",
+      "🟢 綠色",
+      "🟣 紫色",
+      "🌸 粉紅色"
+     ],
+     "answer": 0,
+     "why": "This is a gift for me. It's red."
+    },
+    {
+     "type": "tf",
+     "q": "聖誕老公公來了。",
+     "answer": true,
+     "why": "Santa Claus is here! 聖誕老公公在這裡！"
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "cat": "聽短文",
+   "passage": "Amy: Merry Christmas, Ben!\nBen: Merry Christmas, Amy!\nAmy: Here you are. It's a gift.\nBen: Thank you! What's this? It's a bell!\nAmy: You're welcome.",
+   "listen": "Amy: Merry Christmas, Ben!\nBen: Merry Christmas, Amy!\nAmy: Here you are. It's a gift.\nBen: Thank you! What's this? It's a bell!\nAmy: You're welcome.",
+   "items": [
+    {
+     "type": "mc",
+     "q": "Amy 送 Ben 什麼？",
+     "options": [
+      "🎁 禮物",
+      "⭐ 星星",
+      "🎄 聖誕樹",
+      "⛄ 雪人"
+     ],
+     "answer": 0,
+     "why": "Here you are. It's a gift."
+    },
+    {
+     "type": "mc",
+     "q": "禮物打開後是什麼？",
+     "options": [
+      "🔔 鈴鐺",
+      "⭐ 星星",
+      "🪀 溜溜球",
+      "🪆 洋娃娃"
+     ],
+     "answer": 0,
+     "why": "It's a bell!"
+    },
+    {
+     "type": "mc",
+     "q": "Ben 說 Thank you!，Amy 怎麼回答？",
+     "options": [
+      "You're welcome.",
+      "I'm sorry.",
+      "Try again.",
+      "Come here."
+     ],
+     "answer": 0,
+     "why": "別人說謝謝，回答 You're welcome.（不客氣）"
+    }
+   ]
+  }
+ ]
+}
