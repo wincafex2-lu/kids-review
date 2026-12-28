@@ -34,6 +34,7 @@ MALE = ['am_michael', 'am_adam', 'am_liam', 'am_eric']
 # 對話裡的名字對應男生／女生的聲音；沒列到的名字輪流用
 GIRLS = {'Amy', 'Lily', 'Mom', 'Mia', 'Ann', 'Kate', 'Lisa', 'Teacher', 'Grandma', 'Sister'}
 BOYS = {'Ben', 'Tom', 'Kevin', 'Dad', 'Sam', 'Jack', 'Ken', 'Tim', 'Grandpa', 'Brother'}
+SENTENCE = re.compile(r'(?<=[.!?])\s+')
 SPEAKER = re.compile(r'^\s*([A-Z][\w ]{0,15}):\s*(.*)$')
 
 
@@ -68,6 +69,12 @@ def silence(sec):
     return np.zeros(int(SR * sec), dtype=np.float32)
 
 
+def trim(a, th=0.01):
+    # 去掉每句前後多餘的靜音，停頓長短才會一致
+    idx = np.where(np.abs(a) > th)[0]
+    return a[max(idx[0] - 1200, 0):idx[-1] + 2400] if len(idx) else a
+
+
 def synth(k, text):
     voices, used = {}, {'f': 0, 'm': 0}
     def voice_for(name):
@@ -78,22 +85,25 @@ def synth(k, text):
             voices[name] = pool[(used[g] + (1 if g == 'f' else 0)) % len(pool)]
             used[g] += 1
         return voices[name]
+    # 每一句分開合成再接起來：句子之間停 0.45 秒，換行（下一句台詞或換人）停 0.8 秒，「 / 」停 0.7 秒。
+    # 整段一起合成的話，句子會黏在一起、該停的地方不停。
     parts = [silence(0.15)]
     for line in text.split('\n'):
         m = SPEAKER.match(line)
         v, body = (voice_for(m.group(1)), m.group(2)) if m else (NARRATOR, line)
-        for seg in body.split(' / '):
-            seg = seg.strip()
-            if not seg:
-                continue
-            a, sr = k.create(seg, voice=v, speed=SPEED, lang='en-us')
-            assert sr == SR
-            parts += [a.astype(np.float32), silence(0.6 if ' / ' in body else 0.45)]
+        segs = [x.strip() for x in body.split(' / ') if x.strip()]
+        for si, seg in enumerate(segs):
+            sents = [x for x in SENTENCE.split(seg) if x.strip()]
+            for ti, sent in enumerate(sents):
+                a, sr = k.create(sent, voice=v, speed=SPEED, lang='en-us')
+                assert sr == SR
+                parts.append(trim(a.astype(np.float32)))
+                parts.append(silence(0.45 if ti < len(sents) - 1 else 0.7 if si < len(segs) - 1 else 0.8))
     return np.concatenate(parts)
 
 
 def mp3_b64(k, text):
-    key = hashlib.sha1(f'{NARRATOR}|{SPEED}|{text}'.encode()).hexdigest()
+    key = hashlib.sha1(f'v2|{NARRATOR}|{SPEED}|{text}'.encode()).hexdigest()
     f = CACHE / f'{key}.mp3'
     if not f.exists():
         CACHE.mkdir(exist_ok=True)
