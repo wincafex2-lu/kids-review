@@ -1,0 +1,759 @@
+{
+ "title": "Unit 3 文具（Is this your pencil?）",
+ "source": "康軒 Wonder World 第3冊（四上）",
+ "subtitle": "文具單字、Is this your…?、短母音 o 和長母音 o_e",
+ "term": "期末",
+ "note": "按 🔊 聽發音，🐢 是慢速。聽力題會自動念一次，可以重複聽。",
+ "review": [
+  {
+   "kind": "words",
+   "heading": "單字：文具",
+   "items": [
+    {
+     "word": "book",
+     "meaning": "📕 書",
+     "say": true,
+     "example": "It's a book."
+    },
+    {
+     "word": "eraser",
+     "meaning": "橡皮擦",
+     "say": true,
+     "example": "It's an eraser."
+    },
+    {
+     "word": "marker",
+     "meaning": "麥克筆",
+     "say": true,
+     "example": "It's a marker."
+    },
+    {
+     "word": "pen",
+     "meaning": "🖊️ 原子筆",
+     "say": true,
+     "example": "It's a pen."
+    },
+    {
+     "word": "pencil",
+     "meaning": "✏️ 鉛筆",
+     "say": true,
+     "example": "It's a pencil."
+    },
+    {
+     "word": "ruler",
+     "meaning": "📏 尺",
+     "say": true,
+     "example": "It's a ruler."
+    }
+   ]
+  },
+  {
+   "kind": "words",
+   "heading": "句型",
+   "items": [
+    {
+     "word": "Is this your pencil?",
+     "meaning": "這是你的鉛筆嗎？",
+     "say": true,
+     "example": "Yes, it is."
+    },
+    {
+     "word": "No, it's not.",
+     "meaning": "不，它不是。",
+     "say": true
+    }
+   ]
+  },
+  {
+   "kind": "words",
+   "heading": "發音：短母音 o 和長母音 o_e",
+   "items": [
+    {
+     "word": "o",
+     "meaning": "短母音，例如 hot、dog、box",
+     "say": "hot. dog. box."
+    },
+    {
+     "word": "o_e",
+     "meaning": "長母音，o 念字母 O 的名字，e 不發音，例如 home、nose、rose",
+     "say": "home. nose. rose."
+    },
+    {
+     "word": "hop / hope",
+     "meaning": "hop 跳；hope 希望。只差一個 e，o 的念法就不一樣",
+     "say": "hop. hope."
+    },
+    {
+     "word": "not / note",
+     "meaning": "not 不；note 筆記",
+     "say": "not. note."
+    }
+   ]
+  },
+  {
+   "kind": "points",
+   "heading": "聽力小提醒",
+   "items": [
+    "my 是「我的」，your 是「你的」。",
+    "eraser 開頭是母音的音，要說 an eraser；其他文具說 a book、a pen。",
+    "Is this your …? 用 Yes, it is. 或 No, it's not. 回答，不是 Yes, I am."
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "type": "mc",
+   "cat": "聽單字",
+   "q": "聽一聽，選出聽到的東西。",
+   "options": [
+    "📕 書",
+    "橡皮擦",
+    "📏 尺",
+    "麥克筆"
+   ],
+   "answer": 0,
+   "why": "聽到的是「book」，意思是書。",
+   "listen": "book"
+  },
+  {
+   "type": "mc",
+   "cat": "聽單字",
+   "q": "聽一聽，選出聽到的東西。",
+   "options": [
+    "橡皮擦",
+    "📕 書",
+    "✏️ 鉛筆",
+    "麥克筆"
+   ],
+   "answer": 0,
+   "why": "聽到的是「eraser」，意思是橡皮擦。",
+   "listen": "eraser"
+  },
+  {
+   "type": "mc",
+   "cat": "聽單字",
+   "q": "聽一聽，選出聽到的東西。",
+   "options": [
+    "麥克筆",
+    "🖊️ 原子筆",
+    "📕 書",
+    "橡皮擦"
+   ],
+   "answer": 0,
+   "why": "聽到的是「marker」，意思是麥克筆。",
+   "listen": "marker"
+  },
+  {
+   "type": "mc",
+   "cat": "聽單字",
+   "q": "聽一聽，選出聽到的東西。",
+   "options": [
+    "🖊️ 原子筆",
+    "📏 尺",
+    "麥克筆",
+    "橡皮擦"
+   ],
+   "answer": 0,
+   "why": "聽到的是「pen」，意思是原子筆。",
+   "listen": "pen"
+  },
+  {
+   "type": "mc",
+   "cat": "聽單字",
+   "q": "聽一聽，選出聽到的東西。",
+   "options": [
+    "✏️ 鉛筆",
+    "🖊️ 原子筆",
+    "麥克筆",
+    "📕 書"
+   ],
+   "answer": 0,
+   "why": "聽到的是「pencil」，意思是鉛筆。",
+   "listen": "pencil"
+  },
+  {
+   "type": "mc",
+   "cat": "聽單字",
+   "q": "聽一聽，選出聽到的東西。",
+   "options": [
+    "📏 尺",
+    "✏️ 鉛筆",
+    "橡皮擦",
+    "麥克筆"
+   ],
+   "answer": 0,
+   "why": "聽到的是「ruler」，意思是尺。",
+   "listen": "ruler"
+  },
+  {
+   "type": "mc",
+   "cat": "聽音選字",
+   "q": "聽一聽，選出聽到的英文。",
+   "options": [
+    "book",
+    "pen",
+    "marker",
+    "ruler"
+   ],
+   "answer": 0,
+   "why": "念的是「book」（書）。",
+   "listen": "book"
+  },
+  {
+   "type": "mc",
+   "cat": "聽音選字",
+   "q": "聽一聽，選出聽到的英文。",
+   "options": [
+    "eraser",
+    "pen",
+    "ruler",
+    "pencil"
+   ],
+   "answer": 0,
+   "why": "念的是「eraser」（橡皮擦）。",
+   "listen": "eraser"
+  },
+  {
+   "type": "mc",
+   "cat": "聽音選字",
+   "q": "聽一聽，選出聽到的英文。",
+   "options": [
+    "marker",
+    "ruler",
+    "pencil",
+    "pen"
+   ],
+   "answer": 0,
+   "why": "念的是「marker」（麥克筆）。",
+   "listen": "marker"
+  },
+  {
+   "type": "mc",
+   "cat": "聽音選字",
+   "q": "聽一聽，選出聽到的英文。",
+   "options": [
+    "pen",
+    "ruler",
+    "eraser",
+    "book"
+   ],
+   "answer": 0,
+   "why": "念的是「pen」（原子筆）。",
+   "listen": "pen"
+  },
+  {
+   "type": "mc",
+   "cat": "聽音選字",
+   "q": "聽一聽，選出聽到的英文。",
+   "options": [
+    "pencil",
+    "pen",
+    "ruler",
+    "marker"
+   ],
+   "answer": 0,
+   "why": "念的是「pencil」（鉛筆）。",
+   "listen": "pencil"
+  },
+  {
+   "type": "mc",
+   "cat": "聽音選字",
+   "q": "聽一聽，選出聽到的英文。",
+   "options": [
+    "ruler",
+    "eraser",
+    "pen",
+    "pencil"
+   ],
+   "answer": 0,
+   "why": "念的是「ruler」（尺）。",
+   "listen": "ruler"
+  },
+  {
+   "type": "mc",
+   "cat": "聽句子",
+   "q": "聽一聽，他問的是哪一樣東西？",
+   "options": [
+    "📕 書",
+    "📏 尺",
+    "麥克筆",
+    "🖊️ 原子筆"
+   ],
+   "answer": 0,
+   "why": "\"Is this your book?\" 是問「這是你的書嗎？」",
+   "listen": "Is this your book?"
+  },
+  {
+   "type": "mc",
+   "cat": "聽句子",
+   "q": "聽一聽，他問的是哪一樣東西？",
+   "options": [
+    "橡皮擦",
+    "📏 尺",
+    "麥克筆",
+    "🖊️ 原子筆"
+   ],
+   "answer": 0,
+   "why": "\"Is this your eraser?\" 是問「這是你的橡皮擦嗎？」",
+   "listen": "Is this your eraser?"
+  },
+  {
+   "type": "mc",
+   "cat": "聽句子",
+   "q": "聽一聽，他問的是哪一樣東西？",
+   "options": [
+    "麥克筆",
+    "🖊️ 原子筆",
+    "📕 書",
+    "📏 尺"
+   ],
+   "answer": 0,
+   "why": "\"Is this your marker?\" 是問「這是你的麥克筆嗎？」",
+   "listen": "Is this your marker?"
+  },
+  {
+   "type": "mc",
+   "cat": "聽句子",
+   "q": "聽一聽，他問的是哪一樣東西？",
+   "options": [
+    "🖊️ 原子筆",
+    "✏️ 鉛筆",
+    "📏 尺",
+    "橡皮擦"
+   ],
+   "answer": 0,
+   "why": "\"Is this your pen?\" 是問「這是你的原子筆嗎？」",
+   "listen": "Is this your pen?"
+  },
+  {
+   "type": "mc",
+   "cat": "聽句子",
+   "q": "聽一聽，他問的是哪一樣東西？",
+   "options": [
+    "✏️ 鉛筆",
+    "📕 書",
+    "麥克筆",
+    "🖊️ 原子筆"
+   ],
+   "answer": 0,
+   "why": "\"Is this your pencil?\" 是問「這是你的鉛筆嗎？」",
+   "listen": "Is this your pencil?"
+  },
+  {
+   "type": "mc",
+   "cat": "聽句子",
+   "q": "聽一聽，他問的是哪一樣東西？",
+   "options": [
+    "📏 尺",
+    "✏️ 鉛筆",
+    "📕 書",
+    "🖊️ 原子筆"
+   ],
+   "answer": 0,
+   "why": "\"Is this your ruler?\" 是問「這是你的尺嗎？」",
+   "listen": "Is this your ruler?"
+  },
+  {
+   "type": "mc",
+   "cat": "聽句子",
+   "q": "聽一聽這段對話，那是不是他的鉛筆？",
+   "options": [
+    "是他的",
+    "不是他的"
+   ],
+   "answer": 0,
+   "why": "回答是 Yes, it is.，表示「是的，它是」。",
+   "listen": "Is this your pencil? Yes, it is."
+  },
+  {
+   "type": "mc",
+   "cat": "聽句子",
+   "q": "聽一聽這段對話，那是不是他的橡皮擦？",
+   "options": [
+    "不是他的",
+    "是他的"
+   ],
+   "answer": 0,
+   "why": "回答是 No, it's not.，表示「不，它不是」。",
+   "listen": "Is this your eraser? No, it's not."
+  },
+  {
+   "type": "mc",
+   "cat": "聽句子",
+   "q": "聽一聽這段對話，那是不是他的書？",
+   "options": [
+    "是他的",
+    "不是他的"
+   ],
+   "answer": 0,
+   "why": "回答是 Yes, it is.，表示「是的，它是」。",
+   "listen": "Is this your book? Yes, it is."
+  },
+  {
+   "type": "mc",
+   "cat": "聽句子",
+   "q": "聽一聽這段對話，那是不是他的尺？",
+   "options": [
+    "不是他的",
+    "是他的"
+   ],
+   "answer": 0,
+   "why": "回答是 No, it's not.，表示「不，它不是」。",
+   "listen": "Is this your ruler? No, it's not."
+  },
+  {
+   "type": "mc",
+   "cat": "聽句子",
+   "q": "聽一聽這段對話，那是不是他的麥克筆？",
+   "options": [
+    "是他的",
+    "不是他的"
+   ],
+   "answer": 0,
+   "why": "回答是 Yes, it is.，表示「是的，它是」。",
+   "listen": "Is this your marker? Yes, it is."
+  },
+  {
+   "type": "mc",
+   "cat": "聽句子",
+   "q": "聽一聽這段對話，那是不是他的原子筆？",
+   "options": [
+    "不是他的",
+    "是他的"
+   ],
+   "answer": 0,
+   "why": "回答是 No, it's not.，表示「不，它不是」。",
+   "listen": "Is this your pen? No, it's not."
+  },
+  {
+   "type": "mc",
+   "cat": "聽問句選回答",
+   "q": "聽一聽，選出最適合的回答。",
+   "options": [
+    "Yes, it is.",
+    "It's a pen.",
+    "It's blue.",
+    "Yes, I am."
+   ],
+   "answer": 0,
+   "why": "Is this…? 的問句，用 Yes, it is. 或 No, it's not. 回答。",
+   "listen": "Is this your ruler?",
+   "speakOptions": true
+  },
+  {
+   "type": "mc",
+   "cat": "聽問句選回答",
+   "q": "聽一聽，選出最適合的回答。",
+   "options": [
+    "No, it's not.",
+    "No, I'm not.",
+    "It's a book.",
+    "It's sunny."
+   ],
+   "answer": 0,
+   "why": "問「這是你的書嗎？」不是的話說 No, it's not.",
+   "listen": "Is this your book?",
+   "speakOptions": true
+  },
+  {
+   "type": "mc",
+   "cat": "聽問句選回答",
+   "q": "聽一聽，選出最適合的回答。",
+   "options": [
+    "It's sunny.",
+    "Yes, it is.",
+    "It's a pencil.",
+    "It's twelve o'clock."
+   ],
+   "answer": 0,
+   "why": "問天氣，回答 It's ＋天氣。（Unit 1 複習）",
+   "listen": "How's the weather?",
+   "speakOptions": true
+  },
+  {
+   "type": "mc",
+   "cat": "聽問句選回答",
+   "q": "聽一聽，選出最適合的回答。",
+   "options": [
+    "It's three thirty.",
+    "It's rainy.",
+    "No, it's not.",
+    "It's a marker."
+   ],
+   "answer": 0,
+   "why": "問幾點，回答 It's ＋時間。（Unit 2 複習）",
+   "listen": "What time is it?",
+   "speakOptions": true
+  },
+  {
+   "type": "tf",
+   "cat": "聽力是非",
+   "q": "看圖，聽到的句子和圖一樣嗎？",
+   "answer": true,
+   "why": "聽到 pencil，就是鉛筆。",
+   "listen": "It's a pencil.",
+   "context": "圖：✏️ 鉛筆"
+  },
+  {
+   "type": "tf",
+   "cat": "聽力是非",
+   "q": "看圖，聽到的句子和圖一樣嗎？",
+   "answer": false,
+   "why": "聽到的是 ruler（尺），圖是書。",
+   "listen": "It's a ruler.",
+   "context": "圖：📕 書"
+  },
+  {
+   "type": "tf",
+   "cat": "聽力是非",
+   "q": "看圖，聽到的句子和圖一樣嗎？",
+   "answer": true,
+   "why": "an eraser 是橡皮擦。",
+   "listen": "It's an eraser.",
+   "context": "圖：橡皮擦"
+  },
+  {
+   "type": "tf",
+   "cat": "聽力是非",
+   "q": "看圖，聽到的句子和圖一樣嗎？",
+   "answer": false,
+   "why": "聽到的是 pen（原子筆），圖是麥克筆。",
+   "listen": "It's a pen.",
+   "context": "圖：麥克筆"
+  },
+  {
+   "type": "mc",
+   "cat": "聽句子",
+   "q": "聽一聽，eraser 前面用哪一個？",
+   "options": [
+    "an",
+    "a",
+    "the",
+    "my"
+   ],
+   "answer": 0,
+   "why": "eraser 開頭是母音的音，所以說 an eraser。",
+   "listen": "an eraser"
+  },
+  {
+   "type": "mc",
+   "cat": "聽句子",
+   "q": "聽一聽，他問的是誰的東西？",
+   "options": [
+    "你的",
+    "我的",
+    "他的",
+    "老師的"
+   ],
+   "answer": 0,
+   "why": "your 是「你的」，my 是「我的」。",
+   "listen": "Is this your marker?"
+  },
+  {
+   "type": "mc",
+   "cat": "聽句子",
+   "q": "聽一聽，他說這是誰的東西？",
+   "options": [
+    "我的",
+    "你的",
+    "她的",
+    "老師的"
+   ],
+   "answer": 0,
+   "why": "my 是「我的」。",
+   "listen": "It's my pen."
+  },
+  {
+   "type": "mc",
+   "cat": "發音",
+   "q": "聽一聽，選出聽到的字。",
+   "options": [
+    "hop",
+    "hope"
+   ],
+   "answer": 0,
+   "why": "hop 的 o 是短母音（像 hot、dog 的 o）。",
+   "listen": "hop"
+  },
+  {
+   "type": "mc",
+   "cat": "發音",
+   "q": "聽一聽，選出聽到的字。",
+   "options": [
+    "hope",
+    "hop"
+   ],
+   "answer": 0,
+   "why": "hope 的 o 是長母音（念字母 O 的名字），後面有不發音的 e。",
+   "listen": "hope"
+  },
+  {
+   "type": "mc",
+   "cat": "發音",
+   "q": "聽一聽，選出聽到的字。",
+   "options": [
+    "not",
+    "note"
+   ],
+   "answer": 0,
+   "why": "not 的 o 是短母音（像 hot、dog 的 o）。",
+   "listen": "not"
+  },
+  {
+   "type": "mc",
+   "cat": "發音",
+   "q": "聽一聽，選出聽到的字。",
+   "options": [
+    "note",
+    "not"
+   ],
+   "answer": 0,
+   "why": "note 的 o 是長母音（念字母 O 的名字），後面有不發音的 e。",
+   "listen": "note"
+  },
+  {
+   "type": "mc",
+   "cat": "發音",
+   "q": "聽一聽，選出聽到的字。",
+   "options": [
+    "rod",
+    "rode"
+   ],
+   "answer": 0,
+   "why": "rod 的 o 是短母音（像 hot、dog 的 o）。",
+   "listen": "rod"
+  },
+  {
+   "type": "mc",
+   "cat": "發音",
+   "q": "聽一聽，選出聽到的字。",
+   "options": [
+    "rode",
+    "rod"
+   ],
+   "answer": 0,
+   "why": "rode 的 o 是長母音（念字母 O 的名字），後面有不發音的 e。",
+   "listen": "rode"
+  },
+  {
+   "type": "mc",
+   "cat": "發音",
+   "q": "聽一聽，選出聽到的字。",
+   "options": [
+    "cod",
+    "code"
+   ],
+   "answer": 0,
+   "why": "cod 的 o 是短母音（像 hot、dog 的 o）。",
+   "listen": "cod"
+  },
+  {
+   "type": "mc",
+   "cat": "發音",
+   "q": "聽一聽，選出聽到的字。",
+   "options": [
+    "code",
+    "cod"
+   ],
+   "answer": 0,
+   "why": "code 的 o 是長母音（念字母 O 的名字），後面有不發音的 e。",
+   "listen": "code"
+  },
+  {
+   "type": "mc",
+   "cat": "發音",
+   "q": "聽一聽，選出聽到的字。",
+   "options": [
+    "rob",
+    "robe"
+   ],
+   "answer": 0,
+   "why": "rob 的 o 是短母音（像 hot、dog 的 o）。",
+   "listen": "rob"
+  },
+  {
+   "type": "mc",
+   "cat": "發音",
+   "q": "聽一聽，選出聽到的字。",
+   "options": [
+    "robe",
+    "rob"
+   ],
+   "answer": 0,
+   "why": "robe 的 o 是長母音（念字母 O 的名字），後面有不發音的 e。",
+   "listen": "robe"
+  },
+  {
+   "type": "mc",
+   "cat": "發音",
+   "q": "聽一聽，這個字的 o 是短母音還是長母音？",
+   "options": [
+    "長母音 o_e（像 home）",
+    "短母音 o（像 hot）"
+   ],
+   "answer": 0,
+   "why": "home 的 o 是長母音，念字母 O 的名字。",
+   "listen": "home"
+  },
+  {
+   "type": "mc",
+   "cat": "發音",
+   "q": "聽一聽，這個字的 o 是短母音還是長母音？",
+   "options": [
+    "短母音 o（像 hot）",
+    "長母音 o_e（像 home）"
+   ],
+   "answer": 0,
+   "why": "dog 的 o 是短母音。",
+   "listen": "dog"
+  },
+  {
+   "type": "mc",
+   "cat": "發音",
+   "q": "聽一聽，這個字的 o 是短母音還是長母音？",
+   "options": [
+    "長母音 o_e（像 home）",
+    "短母音 o（像 hot）"
+   ],
+   "answer": 0,
+   "why": "nose 的 o 是長母音，念字母 O 的名字。",
+   "listen": "nose"
+  },
+  {
+   "type": "mc",
+   "cat": "發音",
+   "q": "聽一聽，這個字的 o 是短母音還是長母音？",
+   "options": [
+    "短母音 o（像 hot）",
+    "長母音 o_e（像 home）"
+   ],
+   "answer": 0,
+   "why": "box 的 o 是短母音。",
+   "listen": "box"
+  },
+  {
+   "type": "mc",
+   "cat": "發音",
+   "q": "聽一聽，這個字的 o 是短母音還是長母音？",
+   "options": [
+    "長母音 o_e（像 home）",
+    "短母音 o（像 hot）"
+   ],
+   "answer": 0,
+   "why": "rose 的 o 是長母音，念字母 O 的名字。",
+   "listen": "rose"
+  },
+  {
+   "type": "mc",
+   "cat": "發音",
+   "q": "聽一聽，這個字的 o 是短母音還是長母音？",
+   "options": [
+    "短母音 o（像 hot）",
+    "長母音 o_e（像 home）"
+   ],
+   "answer": 0,
+   "why": "hot 的 o 是短母音。",
+   "listen": "hot"
+  }
+ ]
+}

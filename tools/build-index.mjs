@@ -26,6 +26,8 @@ function checkQuestion(file, q, where, inGroup) {
   if (!q || typeof q !== 'object') return err(file, `${where} 不是題目物件`);
   if (!TYPES.includes(q.type)) return err(file, `${where} 的 type 必須是 ${TYPES.join('/')}，現在是「${q.type}」`);
   if (inGroup && (q.type === 'group' || q.type === 'fix')) return err(file, `${where} 題組裡只能放 mc 或 tf`);
+  if (q.listen !== undefined && (typeof q.listen !== 'string' || !q.listen.trim())) err(file, `${where} listen 要寫要念出來的英文句子（文字）`);
+  if (q.listen !== undefined && !['mc', 'tf'].includes(q.type)) err(file, `${where} 只有 mc、tf 可以加 listen`);
   if (q.type === 'mc') {
     if (!q.q) err(file, `${where} 缺少題目 q`);
     if (!Array.isArray(q.options) || q.options.length < 2) return err(file, `${where} options 至少要 2 個選項`);

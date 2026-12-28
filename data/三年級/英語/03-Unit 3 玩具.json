@@ -1,0 +1,799 @@
+{
+ "title": "Unit 3 玩具（What's this?）",
+ "source": "康軒 Wonder World 第1冊（三上）",
+ "subtitle": "玩具單字、this／that、字母 Pp～Tt",
+ "term": "期末",
+ "note": "按 🔊 聽發音，🐢 是慢速。聽力題會自動念一次，可以重複聽。",
+ "review": [
+  {
+   "kind": "words",
+   "heading": "單字：玩具",
+   "items": [
+    {
+     "word": "a ball",
+     "meaning": "⚽ 球",
+     "say": true,
+     "example": "It's a ball."
+    },
+    {
+     "word": "a car",
+     "meaning": "🚗 玩具車",
+     "say": true,
+     "example": "It's a car."
+    },
+    {
+     "word": "a doll",
+     "meaning": "🪆 洋娃娃",
+     "say": true,
+     "example": "It's a doll."
+    },
+    {
+     "word": "a kite",
+     "meaning": "🪁 風箏",
+     "say": true,
+     "example": "It's a kite."
+    },
+    {
+     "word": "a robot",
+     "meaning": "🤖 機器人",
+     "say": true,
+     "example": "It's a robot."
+    },
+    {
+     "word": "a yo-yo",
+     "meaning": "🪀 溜溜球",
+     "say": true,
+     "example": "It's a yo-yo."
+    }
+   ]
+  },
+  {
+   "kind": "words",
+   "heading": "句型",
+   "items": [
+    {
+     "word": "What's this?",
+     "meaning": "這是什麼？（問身邊、手上的東西）",
+     "say": true,
+     "example": "It's a kite."
+    },
+    {
+     "word": "What's that?",
+     "meaning": "那是什麼？（問比較遠的東西）",
+     "say": true,
+     "example": "It's a robot."
+    }
+   ]
+  },
+  {
+   "kind": "words",
+   "heading": "生活用語",
+   "items": [
+    {
+     "word": "Come here.",
+     "meaning": "過來這裡。",
+     "say": true
+    },
+    {
+     "word": "I'm sorry.",
+     "meaning": "對不起。",
+     "say": true
+    }
+   ]
+  },
+  {
+   "kind": "words",
+   "heading": "字母 Pp～Tt",
+   "items": [
+    {
+     "word": "Pp",
+     "meaning": "例如 pen、pig",
+     "say": "P. pen. pig."
+    },
+    {
+     "word": "Qq",
+     "meaning": "例如 queen",
+     "say": "Q. queen."
+    },
+    {
+     "word": "Rr",
+     "meaning": "例如 robot、red",
+     "say": "R. robot. red."
+    },
+    {
+     "word": "Ss",
+     "meaning": "例如 six、sad",
+     "say": "S. six. sad."
+    },
+    {
+     "word": "Tt",
+     "meaning": "例如 ten、toy",
+     "say": "T. ten. toy."
+    }
+   ]
+  },
+  {
+   "kind": "points",
+   "heading": "聽力小提醒",
+   "items": [
+    "this 是「這個」，東西在身邊；that 是「那個」，東西在遠一點的地方。",
+    "What's 是 What is 的縮寫，It's 是 It is 的縮寫，中間的「'」叫縮寫符號。",
+    "回答 What's this? 時，先說 It's，再說東西的名字，例如 It's a ball."
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "type": "mc",
+   "cat": "聽單字",
+   "q": "聽一聽，選出聽到的東西。",
+   "options": [
+    "⚽ 球",
+    "🪁 風箏",
+    "🪆 洋娃娃",
+    "🚗 玩具車"
+   ],
+   "answer": 0,
+   "why": "聽到的是「a ball」，意思是球。",
+   "listen": "a ball"
+  },
+  {
+   "type": "mc",
+   "cat": "聽單字",
+   "q": "聽一聽，選出聽到的東西。",
+   "options": [
+    "🚗 玩具車",
+    "🪀 溜溜球",
+    "⚽ 球",
+    "🪆 洋娃娃"
+   ],
+   "answer": 0,
+   "why": "聽到的是「a car」，意思是玩具車。",
+   "listen": "a car"
+  },
+  {
+   "type": "mc",
+   "cat": "聽單字",
+   "q": "聽一聽，選出聽到的東西。",
+   "options": [
+    "🪆 洋娃娃",
+    "🪀 溜溜球",
+    "🪁 風箏",
+    "🤖 機器人"
+   ],
+   "answer": 0,
+   "why": "聽到的是「a doll」，意思是洋娃娃。",
+   "listen": "a doll"
+  },
+  {
+   "type": "mc",
+   "cat": "聽單字",
+   "q": "聽一聽，選出聽到的東西。",
+   "options": [
+    "🪁 風箏",
+    "🪆 洋娃娃",
+    "🪀 溜溜球",
+    "🚗 玩具車"
+   ],
+   "answer": 0,
+   "why": "聽到的是「a kite」，意思是風箏。",
+   "listen": "a kite"
+  },
+  {
+   "type": "mc",
+   "cat": "聽單字",
+   "q": "聽一聽，選出聽到的東西。",
+   "options": [
+    "🤖 機器人",
+    "⚽ 球",
+    "🚗 玩具車",
+    "🪀 溜溜球"
+   ],
+   "answer": 0,
+   "why": "聽到的是「a robot」，意思是機器人。",
+   "listen": "a robot"
+  },
+  {
+   "type": "mc",
+   "cat": "聽單字",
+   "q": "聽一聽，選出聽到的東西。",
+   "options": [
+    "🪀 溜溜球",
+    "⚽ 球",
+    "🪆 洋娃娃",
+    "🤖 機器人"
+   ],
+   "answer": 0,
+   "why": "聽到的是「a yo-yo」，意思是溜溜球。",
+   "listen": "a yo-yo"
+  },
+  {
+   "type": "mc",
+   "cat": "聽音選字",
+   "q": "聽一聽，選出聽到的英文。",
+   "options": [
+    "a ball",
+    "a robot",
+    "a doll",
+    "a car"
+   ],
+   "answer": 0,
+   "why": "念的是「a ball」（球）。",
+   "listen": "a ball"
+  },
+  {
+   "type": "mc",
+   "cat": "聽音選字",
+   "q": "聽一聽，選出聽到的英文。",
+   "options": [
+    "a car",
+    "a doll",
+    "a yo-yo",
+    "a kite"
+   ],
+   "answer": 0,
+   "why": "念的是「a car」（玩具車）。",
+   "listen": "a car"
+  },
+  {
+   "type": "mc",
+   "cat": "聽音選字",
+   "q": "聽一聽，選出聽到的英文。",
+   "options": [
+    "a doll",
+    "a car",
+    "a yo-yo",
+    "a kite"
+   ],
+   "answer": 0,
+   "why": "念的是「a doll」（洋娃娃）。",
+   "listen": "a doll"
+  },
+  {
+   "type": "mc",
+   "cat": "聽音選字",
+   "q": "聽一聽，選出聽到的英文。",
+   "options": [
+    "a kite",
+    "a robot",
+    "a ball",
+    "a doll"
+   ],
+   "answer": 0,
+   "why": "念的是「a kite」（風箏）。",
+   "listen": "a kite"
+  },
+  {
+   "type": "mc",
+   "cat": "聽音選字",
+   "q": "聽一聽，選出聽到的英文。",
+   "options": [
+    "a robot",
+    "a car",
+    "a doll",
+    "a kite"
+   ],
+   "answer": 0,
+   "why": "念的是「a robot」（機器人）。",
+   "listen": "a robot"
+  },
+  {
+   "type": "mc",
+   "cat": "聽音選字",
+   "q": "聽一聽，選出聽到的英文。",
+   "options": [
+    "a yo-yo",
+    "a car",
+    "a doll",
+    "a kite"
+   ],
+   "answer": 0,
+   "why": "念的是「a yo-yo」（溜溜球）。",
+   "listen": "a yo-yo"
+  },
+  {
+   "type": "mc",
+   "cat": "聽句子",
+   "q": "聽一聽，他說這是什麼？",
+   "options": [
+    "⚽ 球",
+    "🪆 洋娃娃",
+    "🪁 風箏",
+    "🪀 溜溜球"
+   ],
+   "answer": 0,
+   "why": "\"It's a ball.\" 是「它是球」。",
+   "listen": "What's this? It's a ball."
+  },
+  {
+   "type": "mc",
+   "cat": "聽句子",
+   "q": "聽一聽，他說這是什麼？",
+   "options": [
+    "🚗 玩具車",
+    "🪁 風箏",
+    "🪆 洋娃娃",
+    "🤖 機器人"
+   ],
+   "answer": 0,
+   "why": "\"It's a car.\" 是「它是玩具車」。",
+   "listen": "What's this? It's a car."
+  },
+  {
+   "type": "mc",
+   "cat": "聽句子",
+   "q": "聽一聽，他說這是什麼？",
+   "options": [
+    "🪆 洋娃娃",
+    "🪁 風箏",
+    "🚗 玩具車",
+    "🪀 溜溜球"
+   ],
+   "answer": 0,
+   "why": "\"It's a doll.\" 是「它是洋娃娃」。",
+   "listen": "What's this? It's a doll."
+  },
+  {
+   "type": "mc",
+   "cat": "聽句子",
+   "q": "聽一聽，他說這是什麼？",
+   "options": [
+    "🪁 風箏",
+    "🪀 溜溜球",
+    "🤖 機器人",
+    "🪆 洋娃娃"
+   ],
+   "answer": 0,
+   "why": "\"It's a kite.\" 是「它是風箏」。",
+   "listen": "What's this? It's a kite."
+  },
+  {
+   "type": "mc",
+   "cat": "聽句子",
+   "q": "聽一聽，他說這是什麼？",
+   "options": [
+    "🤖 機器人",
+    "🪀 溜溜球",
+    "🪁 風箏",
+    "🚗 玩具車"
+   ],
+   "answer": 0,
+   "why": "\"It's a robot.\" 是「它是機器人」。",
+   "listen": "What's this? It's a robot."
+  },
+  {
+   "type": "mc",
+   "cat": "聽句子",
+   "q": "聽一聽，他說這是什麼？",
+   "options": [
+    "🪀 溜溜球",
+    "🚗 玩具車",
+    "🤖 機器人",
+    "🪆 洋娃娃"
+   ],
+   "answer": 0,
+   "why": "\"It's a yo-yo.\" 是「它是溜溜球」。",
+   "listen": "What's this? It's a yo-yo."
+  },
+  {
+   "type": "tf",
+   "cat": "聽力是非",
+   "q": "看圖，聽到的句子和圖一樣嗎？",
+   "answer": false,
+   "why": "聽到的是 a doll（洋娃娃），圖是球。",
+   "listen": "It's a doll.",
+   "context": "圖：⚽（球）"
+  },
+  {
+   "type": "tf",
+   "cat": "聽力是非",
+   "q": "看圖，聽到的句子和圖一樣嗎？",
+   "answer": true,
+   "why": "聽到的是 a ball，就是圖上的球。",
+   "listen": "It's a ball.",
+   "context": "圖：⚽（球）"
+  },
+  {
+   "type": "tf",
+   "cat": "聽力是非",
+   "q": "看圖，聽到的句子和圖一樣嗎？",
+   "answer": false,
+   "why": "聽到的是 a kite（風箏），圖是玩具車。",
+   "listen": "It's a kite.",
+   "context": "圖：🚗（玩具車）"
+  },
+  {
+   "type": "tf",
+   "cat": "聽力是非",
+   "q": "看圖，聽到的句子和圖一樣嗎？",
+   "answer": true,
+   "why": "聽到的是 a car，就是圖上的玩具車。",
+   "listen": "It's a car.",
+   "context": "圖：🚗（玩具車）"
+  },
+  {
+   "type": "tf",
+   "cat": "聽力是非",
+   "q": "看圖，聽到的句子和圖一樣嗎？",
+   "answer": false,
+   "why": "聽到的是 a robot（機器人），圖是洋娃娃。",
+   "listen": "It's a robot.",
+   "context": "圖：🪆（洋娃娃）"
+  },
+  {
+   "type": "tf",
+   "cat": "聽力是非",
+   "q": "看圖，聽到的句子和圖一樣嗎？",
+   "answer": true,
+   "why": "聽到的是 a doll，就是圖上的洋娃娃。",
+   "listen": "It's a doll.",
+   "context": "圖：🪆（洋娃娃）"
+  },
+  {
+   "type": "tf",
+   "cat": "聽力是非",
+   "q": "看圖，聽到的句子和圖一樣嗎？",
+   "answer": false,
+   "why": "聽到的是 a yo-yo（溜溜球），圖是風箏。",
+   "listen": "It's a yo-yo.",
+   "context": "圖：🪁（風箏）"
+  },
+  {
+   "type": "tf",
+   "cat": "聽力是非",
+   "q": "看圖，聽到的句子和圖一樣嗎？",
+   "answer": true,
+   "why": "聽到的是 a kite，就是圖上的風箏。",
+   "listen": "It's a kite.",
+   "context": "圖：🪁（風箏）"
+  },
+  {
+   "type": "tf",
+   "cat": "聽力是非",
+   "q": "看圖，聽到的句子和圖一樣嗎？",
+   "answer": false,
+   "why": "聽到的是 a ball（球），圖是機器人。",
+   "listen": "It's a ball.",
+   "context": "圖：🤖（機器人）"
+  },
+  {
+   "type": "tf",
+   "cat": "聽力是非",
+   "q": "看圖，聽到的句子和圖一樣嗎？",
+   "answer": true,
+   "why": "聽到的是 a robot，就是圖上的機器人。",
+   "listen": "It's a robot.",
+   "context": "圖：🤖（機器人）"
+  },
+  {
+   "type": "tf",
+   "cat": "聽力是非",
+   "q": "看圖，聽到的句子和圖一樣嗎？",
+   "answer": false,
+   "why": "聽到的是 a car（玩具車），圖是溜溜球。",
+   "listen": "It's a car.",
+   "context": "圖：🪀（溜溜球）"
+  },
+  {
+   "type": "tf",
+   "cat": "聽力是非",
+   "q": "看圖，聽到的句子和圖一樣嗎？",
+   "answer": true,
+   "why": "聽到的是 a yo-yo，就是圖上的溜溜球。",
+   "listen": "It's a yo-yo.",
+   "context": "圖：🪀（溜溜球）"
+  },
+  {
+   "type": "mc",
+   "cat": "聽問句選回答",
+   "q": "聽一聽，選出最適合的回答。",
+   "options": [
+    "It's a robot.",
+    "I'm nine.",
+    "Yes, I am.",
+    "Thank you."
+   ],
+   "answer": 0,
+   "why": "問「這是什麼？」，要回答「它是……」。",
+   "listen": "What's this?",
+   "speakOptions": true
+  },
+  {
+   "type": "mc",
+   "cat": "聽問句選回答",
+   "q": "聽一聽，選出最適合的回答。",
+   "options": [
+    "It's a doll.",
+    "I'm ten.",
+    "No, I'm not.",
+    "You're welcome."
+   ],
+   "answer": 0,
+   "why": "問「那是什麼？」，要回答「它是……」。",
+   "listen": "What's that?",
+   "speakOptions": true
+  },
+  {
+   "type": "mc",
+   "cat": "聽問句選回答",
+   "q": "聽一聽，選出最適合的回答。",
+   "options": [
+    "I'm eight.",
+    "It's a car.",
+    "Yes, I am.",
+    "I'm sorry."
+   ],
+   "answer": 0,
+   "why": "問「你幾歲？」，要回答「我……歲」。（Unit 1 複習）",
+   "listen": "How old are you?",
+   "speakOptions": true
+  },
+  {
+   "type": "mc",
+   "cat": "聽問句選回答",
+   "q": "聽一聽，選出最適合的回答。",
+   "options": [
+    "Yes, I am.",
+    "It's a ball.",
+    "I'm nine.",
+    "Come here."
+   ],
+   "answer": 0,
+   "why": "問「你餓了嗎？」，可以回答 Yes, I am. 或 No, I'm not.（Unit 2 複習）",
+   "listen": "Are you hungry?",
+   "speakOptions": true
+  },
+  {
+   "type": "mc",
+   "cat": "聽句子",
+   "q": "聽一聽，他問的是哪一個？",
+   "options": [
+    "那個（比較遠的東西）",
+    "這個（身邊的東西）",
+    "你幾歲",
+    "你餓了嗎"
+   ],
+   "answer": 0,
+   "why": "that 指比較遠的東西；this 指身邊、手上的東西。",
+   "listen": "What's that?"
+  },
+  {
+   "type": "mc",
+   "cat": "聽句子",
+   "q": "聽一聽，他問的是哪一個？",
+   "options": [
+    "這個（身邊的東西）",
+    "那個（比較遠的東西）",
+    "你幾歲",
+    "你餓了嗎"
+   ],
+   "answer": 0,
+   "why": "this 指身邊、手上的東西。",
+   "listen": "What's this?"
+  },
+  {
+   "type": "mc",
+   "cat": "生活用語",
+   "q": "聽一聽，這句話是什麼意思？",
+   "options": [
+    "過來這裡。",
+    "對不起。",
+    "謝謝你。",
+    "做得好！"
+   ],
+   "answer": 0,
+   "why": "Come here. 是叫別人「過來這裡」。",
+   "listen": "Come here."
+  },
+  {
+   "type": "mc",
+   "cat": "生活用語",
+   "q": "聽一聽，這句話是什麼意思？",
+   "options": [
+    "對不起。",
+    "過來這裡。",
+    "不客氣。",
+    "再試一次。"
+   ],
+   "answer": 0,
+   "why": "I'm sorry. 是「對不起」。",
+   "listen": "I'm sorry."
+  },
+  {
+   "type": "mc",
+   "cat": "生活用語",
+   "q": "不小心撞到同學，要說哪一句？",
+   "options": [
+    "I'm sorry.",
+    "Come here.",
+    "Thank you.",
+    "You're welcome."
+   ],
+   "answer": 0,
+   "why": "做錯事或撞到人，要說 I'm sorry.（對不起）",
+   "speakOptions": true
+  },
+  {
+   "type": "mc",
+   "cat": "生活用語",
+   "q": "想請弟弟走過來，要說哪一句？",
+   "options": [
+    "Come here.",
+    "I'm sorry.",
+    "Here you are.",
+    "Thank you."
+   ],
+   "answer": 0,
+   "why": "Come here. 是「過來這裡」。",
+   "speakOptions": true
+  },
+  {
+   "type": "mc",
+   "cat": "字母",
+   "q": "聽一聽，選出聽到的字母。",
+   "options": [
+    "P",
+    "D",
+    "B",
+    "O"
+   ],
+   "answer": 0,
+   "why": "念的是字母 P（Pp）。",
+   "listen": "P"
+  },
+  {
+   "type": "mc",
+   "cat": "字母",
+   "q": "聽一聽，選出聽到的字母。",
+   "options": [
+    "Q",
+    "G",
+    "S",
+    "P"
+   ],
+   "answer": 0,
+   "why": "念的是字母 Q（Qq）。",
+   "listen": "Q"
+  },
+  {
+   "type": "mc",
+   "cat": "字母",
+   "q": "聽一聽，選出聽到的字母。",
+   "options": [
+    "R",
+    "Q",
+    "K",
+    "B"
+   ],
+   "answer": 0,
+   "why": "念的是字母 R（Rr）。",
+   "listen": "R"
+  },
+  {
+   "type": "mc",
+   "cat": "字母",
+   "q": "聽一聽，選出聽到的字母。",
+   "options": [
+    "S",
+    "B",
+    "P",
+    "O"
+   ],
+   "answer": 0,
+   "why": "念的是字母 S（Ss）。",
+   "listen": "S"
+  },
+  {
+   "type": "mc",
+   "cat": "字母",
+   "q": "聽一聽，選出聽到的字母。",
+   "options": [
+    "T",
+    "R",
+    "P",
+    "B"
+   ],
+   "answer": 0,
+   "why": "念的是字母 T（Tt）。",
+   "listen": "T"
+  },
+  {
+   "type": "mc",
+   "cat": "字母",
+   "q": "聽一聽，這個字開頭是哪個字母？",
+   "options": [
+    "Rr",
+    "Ss",
+    "Qq",
+    "Tt"
+   ],
+   "answer": 0,
+   "why": "robot 開頭的字母是 Rr。",
+   "listen": "robot"
+  },
+  {
+   "type": "mc",
+   "cat": "字母",
+   "q": "聽一聽，這個字開頭是哪個字母？",
+   "options": [
+    "Tt",
+    "Rr",
+    "Qq",
+    "Ss"
+   ],
+   "answer": 0,
+   "why": "ten 開頭的字母是 Tt。",
+   "listen": "ten"
+  },
+  {
+   "type": "mc",
+   "cat": "字母",
+   "q": "聽一聽，這個字開頭是哪個字母？",
+   "options": [
+    "Pp",
+    "Tt",
+    "Qq",
+    "Ss"
+   ],
+   "answer": 0,
+   "why": "pen 開頭的字母是 Pp。",
+   "listen": "pen"
+  },
+  {
+   "type": "mc",
+   "cat": "字母",
+   "q": "聽一聽，這個字開頭是哪個字母？",
+   "options": [
+    "Ss",
+    "Qq",
+    "Pp",
+    "Rr"
+   ],
+   "answer": 0,
+   "why": "six 開頭的字母是 Ss。",
+   "listen": "six"
+  },
+  {
+   "type": "mc",
+   "cat": "字母",
+   "q": "聽一聽，這個字開頭是哪個字母？",
+   "options": [
+    "Qq",
+    "Ss",
+    "Tt",
+    "Pp"
+   ],
+   "answer": 0,
+   "why": "queen 開頭的字母是 Qq。",
+   "listen": "queen"
+  },
+  {
+   "type": "mc",
+   "cat": "字母",
+   "q": "聽一聽，這個字開頭是哪個字母？",
+   "options": [
+    "Pp",
+    "Ss",
+    "Tt",
+    "Rr"
+   ],
+   "answer": 0,
+   "why": "pig 開頭的字母是 Pp。",
+   "listen": "pig"
+  },
+  {
+   "type": "mc",
+   "cat": "字母",
+   "q": "聽一聽，這個字開頭是哪個字母？",
+   "options": [
+    "Tt",
+    "Qq",
+    "Ss",
+    "Rr"
+   ],
+   "answer": 0,
+   "why": "toy 開頭的字母是 Tt。",
+   "listen": "toy"
+  }
+ ]
+}

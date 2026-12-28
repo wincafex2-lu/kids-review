@@ -31,5 +31,26 @@ const KR = (() => {
   // 同一科有不同版本時，資料夾寫成「國語（康軒）」；遊戲判斷題型時用括號前的科目名
   const baseSubject = name => String(name || '').replace(/[（(][^（）()]*[）)]$/, '');
 
-  return { store, wrong, esc, dataUrl, loadIndex, loadUnitFile, baseSubject };
+  // 英語聽力：用瀏覽器內建的語音朗讀（不用音檔）。優先選美式英語的聲音。
+  const synth = typeof speechSynthesis !== 'undefined' ? speechSynthesis : null;
+  const pickVoice = () => {
+    const vs = synth?.getVoices() || [];
+    const en = vs.filter(v => /^en[-_]/i.test(v.lang));
+    return en.find(v => /en[-_]US/i.test(v.lang) && v.localService) || en.find(v => /en[-_]US/i.test(v.lang)) || en[0] || null;
+  };
+  let voice = null;
+  if (synth) { voice = pickVoice(); synth.addEventListener?.('voiceschanged', () => { voice = pickVoice(); }); }
+  const say = (text, slow = false) => {
+    if (!synth || !text) return false;
+    synth.cancel();
+    const u = new SpeechSynthesisUtterance(String(text));
+    u.lang = voice?.lang || 'en-US';
+    if (voice) u.voice = voice;
+    u.rate = slow ? 0.6 : 0.85;
+    synth.speak(u);
+    return true;
+  };
+  const canSay = () => !!synth;
+
+  return { store, wrong, esc, dataUrl, loadIndex, loadUnitFile, baseSubject, say, canSay };
 })();
